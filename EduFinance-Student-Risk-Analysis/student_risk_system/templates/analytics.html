@@ -1,0 +1,204 @@
+{% extends "base.html" %}
+
+{% block head %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+    .chart-container-premium { position: relative; height: 320px; width: 100%; padding: 10px; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h2 class="fw-bold mb-1">
+            AI Intelligence Analytics
+            {% if current_user.district != 'All' %}
+                <span class="badge bg-primary ms-2 align-top text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">{{ current_user.district }}</span>
+            {% else %}
+                <span class="badge bg-dark ms-2 align-top text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">STATE OVERVIEW</span>
+            {% endif %}
+        </h2>
+        <p class="text-muted mb-0">Deep dive into percentage distributions and customized risk categorization.</p>
+    </div>
+</div>
+
+<div class="row fade-in-up">
+    <!-- 1. Overall Risk Percentage (Pie) -->
+    <div class="col-lg-6 mb-4">
+        <div class="card-premium h-100 text-center">
+            <h5 class="fw-bold text-dark mb-1">Overall Risk Percentage</h5>
+            <p class="text-muted small mb-4">Distribution of High, Medium, and Low risk students</p>
+            <div class="chart-container-premium d-flex justify-content-center">
+                <canvas id="riskChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <!-- 2. Problem Types Analysis (Bar) -->
+    <div class="col-lg-6 mb-4">
+        <div class="card-premium h-100 text-center" style="animation-delay: 0.1s;">
+            <h5 class="fw-bold text-dark mb-1">Problem Areas Overview</h5>
+            <p class="text-muted small mb-4">Frequency of Family, Financial, and Health/Academic issues</p>
+            <div class="chart-container-premium d-flex justify-content-center">
+                <canvas id="problemChart"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Categorize and Filter Tool inside Analytics -->
+<div class="card-premium mt-2 slide-down" style="animation-delay: 0.2s;">
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 pb-3 mb-4 border-bottom">
+        <div>
+            <h5 class="fw-bold text-dark mb-0">Filter & Categorize Students</h5>
+            <p class="text-muted small mb-0">Cross-reference risk levels and active problem domains.</p>
+        </div>
+        <div class="d-flex gap-3">
+            <div class="shadow-sm rounded border">
+                <select class="form-select bg-light border-0" id="riskFilter" style="width: 180px; font-weight: 500;">
+                    <option value="all">All Risk Levels</option>
+                    <option value="High">🔴 High Risk</option>
+                    <option value="Medium">🟡 Medium Risk</option>
+                    <option value="Low">🟢 Low Risk</option>
+                </select>
+            </div>
+            <div class="shadow-sm rounded border">
+                <select class="form-select bg-light border-0" id="probFilter" style="width: 180px; font-weight: 500;">
+                    <option value="all">All Problem Types</option>
+                    <option value="Family">Family</option>
+                    <option value="Financial">Financial</option>
+                    <option value="Academic">Academic</option>
+                    <option value="Health">Health</option>
+                </select>
+            </div>
+        </div>
+    </div>
+    
+    <div class="table-responsive" style="max-height: 400px; overflow-y: auto;">
+        <table class="table table-premium table-hover" id="analyticsTable">
+            <thead class="sticky-top bg-white shadow-sm">
+                <tr>
+                    <th class="ps-4">Student Name</th>
+                    <th>Risk Profile</th>
+                    <th>Target Problem Area</th>
+                    <th>Current Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for s in students %}
+                <tr>
+                    <td class="fw-bold ps-4 text-dark">{{ s.student_name }}</td>
+                    <td data-risk="{{ s.risk_level }}">
+                        {% if s.risk_level == 'High' %} <span class="badge badge-pill-premium badge-red">High Risk</span>
+                        {% elif s.risk_level == 'Medium' %} <span class="badge badge-pill-premium badge-yellow">Medium Risk</span>
+                        {% else %} <span class="badge badge-pill-premium badge-green">Low Risk</span> {% endif %}
+                    </td>
+                    <td><span class="text-muted fw-bold"><i class="fas fa-tag me-2 small"></i>{{ s.problem_type }}</span></td>
+                    <td><span class="badge bg-light text-dark border font-monospace shadow-sm">{{ s.status }}</span></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <div id="noResults" class="text-center py-5 d-none">
+            <div class="text-muted"><i class="fas fa-search fa-2x mb-3"></i><br>No patterns match these exact categories.</div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    const riskData = JSON.parse('{{ risk_data | tojson | safe }}');
+    const problemData = JSON.parse('{{ problem_data | tojson | safe }}');
+    
+    const totalRisk = Object.values(riskData).reduce((a, b) => a + b, 0);
+
+    Chart.defaults.font.family = "'Inter', sans-serif";
+    Chart.defaults.color = '#6B7280';
+
+    new Chart(document.getElementById('riskChart').getContext('2d'), {
+        type: 'pie',
+        data: {
+            labels: Object.keys(riskData),
+            datasets: [{
+                data: Object.values(riskData),
+                backgroundColor: ['#10B981', '#F59E0B', '#EF4444'],
+                borderWidth: 0,
+                hoverOffset: 6
+            }]
+        },
+        options: {
+            responsive: true, maintainAspectRatio: false,
+            plugins: {
+                legend: { position: 'bottom', labels: { usePointStyle: true, padding: 20, font: { weight: 600 } } },
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            let val = context.raw;
+                            let percentage = totalRisk > 0 ? Math.round((val / totalRisk) * 100) : 0;
+                            return ` ${context.label}: ${percentage}% (${val} Students)`;
+                        }
+                    },
+                    backgroundColor: '#111827', padding: 16, cornerRadius: 10,
+                    titleFont: { size: 14, family: 'Inter' }, bodyFont: { size: 13, family: 'Inter' }
+                }
+            }
+        }
+    });
+
+    new Chart(document.getElementById('problemChart').getContext('2d'), {
+        type: 'bar',
+        data: {
+            labels: Object.keys(problemData),
+            datasets: [{
+                label: 'Number of Students',
+                data: Object.values(problemData),
+                backgroundColor: ['#4F46E5', '#EC4899', '#06B6D4', '#8B5CF6'],
+                borderRadius: 6,
+                barPercentage: 0.6
+            }]
+        },
+        options: {
+            responsive: true, maintainAspectRatio: false,
+            plugins: {
+                legend: { display: false },
+                tooltip: { backgroundColor: '#111827', padding: 12, cornerRadius: 8 }
+            },
+            scales: {
+                y: { beginAtZero: true, grid: { color: 'rgba(0,0,0,0.05)', drawBorder: false } },
+                x: { grid: { display: false } }
+            }
+        }
+    });
+    
+    // Local Table Filtering
+    document.getElementById('riskFilter').addEventListener('change', filterAnalyticsTable);
+    document.getElementById('probFilter').addEventListener('change', filterAnalyticsTable);
+
+    function filterAnalyticsTable() {
+        let rVal = document.getElementById('riskFilter').value.replace('🔴 ', '').replace('🟡 ', '').replace('🟢 ', '').trim();
+        let pVal = document.getElementById('probFilter').value;
+        let trs = document.getElementById('analyticsTable').getElementsByTagName('tbody')[0].getElementsByTagName('tr');
+        let visibleCount = 0;
+
+        for (let i = 0; i < trs.length; i++) {
+            let rTd = trs[i].getElementsByTagName('td')[1];
+            let pTd = trs[i].getElementsByTagName('td')[2];
+            
+            if (rTd && pTd) {
+                let riskLevel = rTd.getAttribute('data-risk');
+                let matchR = (rVal === 'all') || (riskLevel === rVal);
+                let matchP = (pVal === 'all') || pTd.textContent.includes(pVal);
+                if (matchR && matchP) {
+                    trs[i].style.display = "";
+                    visibleCount++;
+                } else {
+                    trs[i].style.display = "none";
+                }
+            }
+        }
+        
+        document.getElementById('noResults').classList.toggle('d-none', visibleCount > 0);
+        document.getElementById('analyticsTable').classList.toggle('d-none', visibleCount === 0);
+    }
+</script>
+{% endblock %}

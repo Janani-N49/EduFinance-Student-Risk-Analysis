@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiskDetect - Intelligence Login</title>
+    <!-- Premium Font (Inter) & Bootstrap -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+            min-height: 100vh;
+        }
+        .split-layout { display: flex; min-height: 100vh; }
+        .split-left {
+            flex: 1;
+            background: linear-gradient(135deg, #1e0059 0%, #0a0026 100%);
+            display: flex; flex-direction: column; justify-content: center;
+            padding: 4rem; position: relative; overflow: hidden;
+            color: #fff;
+        }
+        .split-left::after {
+            content: '';
+            position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+            background: radial-gradient(circle, rgba(139,92,246,0.15) 0%, rgba(0,0,0,0) 70%);
+            animation: pulse 15s infinite linear;
+        }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+        
+        .split-right {
+            flex: 1; display: flex; align-items: center; justify-content: center;
+            background: #fff; padding: 2rem;
+        }
+        .login-card { max-width: 440px; width: 100%; }
+        
+        .form-control-premium {
+            background-color: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px;
+            padding: 0.8rem 1.2rem; font-size: 1rem; color: #111827; transition: all 0.3s ease;
+        }
+        .form-control-premium:focus {
+            background-color: #fff; border-color: #8b5cf6;
+            box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.1); outline: none;
+        }
+        .btn-premium {
+            background: #8b5cf6; color: #fff; border: none; border-radius: 12px;
+            padding: 0.8rem 1.5rem; font-weight: 600; font-size: 1rem; width: 100%; transition: all 0.3s;
+        }
+        .btn-premium:hover { background: #7c3aed; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3); color: #fff;}
+        .glass-badge {
+            background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2); padding: 0.5rem 1rem;
+            border-radius: 20px; font-size: 0.85rem; letter-spacing: 1px; display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="split-layout">
+        <!-- Left Showcase -->
+        <div class="split-left d-none d-lg-flex">
+            <div style="z-index: 1;">
+                <div class="glass-badge mb-4"><i class="fas fa-shield-alt me-2 text-info"></i>ENTERPRISE INTELLIGENCE</div>
+                <h1 class="display-4 fw-bold mb-3" style="line-height: 1.1;">Identify student <br>risks before they <br><span style="color: #c4b5fd;">become crises.</span></h1>
+                <p class="lead mb-0 text-white-50" style="max-width: 450px;">A state-of-the-art predictive ecosystem powering local and global educational authorities with real-time intervention capabilities.</p>
+            </div>
+        </div>
+        
+        <!-- Right Login Panel -->
+        <div class="split-right">
+            <div class="login-card">
+                <div class="text-center mb-5">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-light text-primary rounded-circle mb-3 shadow-sm" style="width: 72px; height: 72px;">
+                        <i class="fas fa-chart-line fa-2x"></i>
+                    </div>
+                    <h3 class="fw-bold text-dark">Welcome back</h3>
+                    <p class="text-muted">Enter your district authority credentials.</p>
+                </div>
+                
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        {% for category, message in messages %}
+                            <div class="alert alert-danger bg-danger bg-opacity-10 text-danger border-0 rounded-3 small fw-bold mb-4">
+                                <i class="fas fa-exclamation-circle me-2"></i>{{ message }}
+                            </div>
+                        {% endfor %}
+                    {% endif %}
+                {% endwith %}
+
+                <form method="POST" action="{{ url_for('login') }}">
+                    <div class="mb-4">
+                        <label class="form-label fw-bold text-secondary small" style="letter-spacing: 0.5px;">SECURE ID</label>
+                        <input type="text" class="form-control-premium w-100" name="username" placeholder="e.g., chennai_admin, cm_admin" required>
+                    </div>
+                    <div class="mb-5">
+                        <div class="d-flex justify-content-between">
+                            <label class="form-label fw-bold text-secondary small" style="letter-spacing: 0.5px;">PASSWORD</label>
+                            <a href="#" class="small text-decoration-none" style="color: #8b5cf6;">Forgot password?</a>
+                        </div>
+                        <input type="password" class="form-control-premium w-100" name="password" placeholder="••••••••" required>
+                    </div>
+                    <button type="submit" class="btn-premium mb-4">Authenticate & Enter <i class="fas fa-arrow-right ms-2"></i></button>
+                    
+                    <div class="p-3 bg-light rounded text-center small text-muted border">
+                        <strong>Demo Accounts Setup</strong><br>
+                        CM (Statewide): <span class="badge bg-dark ms-1">cm_admin</span> / <span class="badge bg-secondary">cm123</span><br>
+                        Chennai Collector: <span class="badge bg-info text-dark ms-1">chennai_admin</span> / <span class="badge bg-secondary">chennai</span><br>
+                        Salem Collector: <span class="badge bg-info text-dark ms-1">salem_admin</span> / <span class="badge bg-secondary">salem</span><br>
+                        <em>Coimbatore, Madurai, Trichy follow same pattern.</em>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

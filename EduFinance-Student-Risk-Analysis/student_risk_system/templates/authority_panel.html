@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-5">
+    <div>
+        <h2 class="fw-bold mb-1 text-danger">
+            <i class="fas fa-shield-alt me-2"></i>Authority Intervention Desk
+            {% if current_user.district != 'All' %}
+                <span class="badge bg-danger ms-2 align-top text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">{{ current_user.district }}</span>
+            {% else %}
+                <span class="badge bg-dark ms-2 align-top text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">STATE OVERVIEW</span>
+            {% endif %}
+        </h2>
+        <p class="text-muted mb-0">High priority operational escalations requiring immediate action.</p>
+    </div>
+    <span class="badge badge-pill-premium badge-red px-3 py-2 shadow-sm fs-6"><i class="fas fa-exclamation-triangle me-2"></i>Critical Actions Mode</span>
+</div>
+
+<div class="card-premium p-0 overflow-hidden slide-down" style="border: 1px solid rgba(239, 68, 68, 0.3); box-shadow: 0 10px 25px -5px rgba(239, 68, 68, 0.1);">
+    <div class="table-responsive">
+        <table class="table table-premium mb-0">
+            <thead>
+                <tr>
+                    <th class="ps-4">Target Identified</th>
+                    <th>Issue Vector</th>
+                    <th>Parental Contact</th>
+                    <th>System Flag Reason</th>
+                    <th>Current State</th>
+                    <th class="pe-4 text-end">Override Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for student in students %}
+                <tr>
+                    <td class="ps-4 fw-bold text-dark">{{ student.student_name }}</td>
+                    <td>
+                        <span class="badge bg-light text-dark border px-2 py-1 shadow-sm">{{ student.problem_type }}</span>
+                    </td>
+                    <td class="fw-medium text-muted"><i class="fas fa-phone-alt me-2 small text-primary"></i>{{ student.parent_mobile }}</td>
+                    <td class="text-danger fw-bold"><i class="fas fa-bell me-2"></i>{{ student.response_status or 'Time-To-Live Exceeded' }}</td>
+                    <td>
+                        <span class="badge badge-pill-premium badge-yellow shadow-sm"><i class="fas fa-hourglass-half me-1"></i>Awaiting Review</span>
+                    </td>
+                    <td class="pe-4 text-end">
+                        <form action="{{ url_for('resolve_escalation', student_id=student.student_id) }}" method="POST" class="d-inline">
+                            <button type="submit" class="btn btn-sm btn-primary-premium" style="background: linear-gradient(135deg, #10B981, #059669);">
+                                <i class="fas fa-check-circle me-1"></i> Authorize Fix
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                {% endfor %}
+                {% if not students %}
+                <tr>
+                    <td colspan="6" class="text-center py-5 text-muted">
+                        <div class="d-flex flex-column align-items-center justify-content-center py-4">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center mb-3 shadow-sm" style="width: 80px; height: 80px; background: linear-gradient(135deg, #d1fae5, #a7f3d0);">
+                                <i class="fas fa-check fa-2x text-emerald" style="color: #059669;"></i>
+                            </div>
+                            <h5 class="fw-bold text-dark mb-1">No Active Escalations</h5>
+                            <p class="mb-0 text-muted">All systems nominal. No pending actions required from authority.</p>
+                        </div>
+                    </td>
+                </tr>
+                {% endif %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

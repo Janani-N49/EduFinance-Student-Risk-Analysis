@@ -1,0 +1,210 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-5">
+    <div>
+        <h2 class="fw-bold mb-1">
+            Student Intelligence Dashboard 
+            {% if current_user.district != 'All' %}
+                <span class="badge bg-primary ms-2 align-top text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">{{ current_user.district }}</span>
+            {% else %}
+                <span class="badge bg-dark ms-2 align-top text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">STATE OVERVIEW</span>
+            {% endif %}
+        </h2>
+        <p class="text-muted mb-0">Overview of student risk factors and system alerts.</p>
+    </div>
+    <div>
+        <a href="{{ url_for('export_csv') }}" class="btn btn-outline-secondary bg-white shadow-sm border-0"><i class="fas fa-download me-2 text-primary"></i>Export Report</a>
+    </div>
+</div>
+
+<div class="card-premium mb-4">
+    <div class="d-flex flex-wrap gap-4 align-items-end">
+        <div class="flex-grow-1" style="min-width: 250px;">
+            <label class="form-label small fw-bold text-muted" style="letter-spacing: 1px;">SEARCH STUDENTS / SCHOOLS</label>
+            <div class="input-group drop-shadow-sm">
+                <span class="input-group-text bg-light border-0 px-3"><i class="fas fa-search text-muted"></i></span>
+                <input type="text" id="searchInput" class="form-control bg-light border-0 py-2 ps-1" placeholder="Search by name, ID, or school...">
+            </div>
+        </div>
+        <div style="min-width: 180px;">
+            <label class="form-label small fw-bold text-muted" style="letter-spacing: 1px;">RISK LEVEL</label>
+            <select class="form-select bg-light border-0 py-2 shadow-sm" id="riskFilter">
+                <option value="all">All Risks</option>
+                <option value="High">High Risk</option>
+                <option value="Medium">Medium Risk</option>
+                <option value="Low">Low Risk</option>
+            </select>
+        </div>
+        <div style="min-width: 180px;">
+            <label class="form-label small fw-bold text-muted" style="letter-spacing: 1px;">PROBLEM TYPE</label>
+            <select class="form-select bg-light border-0 py-2 shadow-sm" id="problemFilter">
+                <option value="all">All Problems</option>
+                <option value="Family">Family</option>
+                <option value="Financial">Financial</option>
+                <option value="Academic">Academic</option>
+            </select>
+        </div>
+        <div style="min-width: 180px;">
+            <label class="form-label small fw-bold text-muted" style="letter-spacing: 1px;">CLEAR FILTERS</label>
+            <button class="btn btn-light w-100 shadow-sm border" onclick="document.getElementById('searchInput').value=''; document.getElementById('riskFilter').value='all'; document.getElementById('problemFilter').value='all'; filterTable();">Reset Grid</button>
+        </div>
+    </div>
+</div>
+
+<div class="card-premium p-0 overflow-hidden slide-down" style="animation-delay: 0.1s;">
+    <div class="table-responsive">
+        <table class="table table-premium mb-0" id="studentTable">
+            <thead>
+                <tr>
+                    <th class="ps-4">S.No (SID)</th>
+                    <th>Student Name</th>
+                    <th>School Name</th>
+                    <th>Risk Profile</th>
+                    <th>Core Issue</th>
+                    <th>System Status</th>
+                    <th class="pe-4 text-end">Quick Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for student in students %}
+                <tr>
+                    <td class="ps-4 fw-medium text-muted">#{{ student.student_id }}</td>
+                    <td class="fw-bold text-dark">{{ student.student_name }}</td>
+                    <td class="text-secondary fw-medium" style="max-width: 200px;">
+                        <span class="d-inline-block text-truncate w-100"><i class="fas fa-school text-primary opacity-50 me-2"></i>{{ student.school }}</span>
+                    </td>
+                    <td data-risk="{{ student.risk_level }}">
+                        {% if student.risk_level == 'High' %}
+                            <span class="badge badge-pill-premium badge-red"><i class="fas fa-exclamation-triangle me-1"></i> High Focus</span>
+                        {% elif student.risk_level == 'Medium' %}
+                            <span class="badge badge-pill-premium badge-yellow"><i class="fas fa-exclamation-circle me-1"></i> Monitor</span>
+                        {% else %}
+                            <span class="badge badge-pill-premium badge-green"><i class="fas fa-check-circle me-1"></i> Stable</span>
+                        {% endif %}
+                    </td>
+                    <td>
+                        <span class="text-muted fw-bold"><i class="fas fa-dot-circle fa-xs me-2 
+                        {% if student.problem_type == 'Financial' %}text-warning{% elif student.problem_type == 'Academic' %}text-primary{% else %}text-info{% endif %}"></i>{{ student.problem_type }}</span>
+                    </td>
+                    <td>
+                        <span class="badge bg-light text-dark border shadow-sm {% if 'Resolved' in student.status %}bg-success bg-opacity-10 text-success border-success{% endif %}">
+                            {{ student.status }}
+                        </span>
+                    </td>
+                    <td class="pe-4 text-end">
+                        <div class="dropdown">
+                            <button class="btn btn-sm btn-light border dropdown-toggle px-3 shadow-sm" type="button" data-bs-toggle="dropdown">
+                                Actions
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end shadow border-0 py-2">
+                                <li>
+                                    <button class="dropdown-item py-2" data-bs-toggle="modal" data-bs-target="#smsModal{{ student.student_id }}">
+                                        <i class="fas fa-sms me-2 text-primary fw-icon"></i> Dispatch SMS Override
+                                    </button>
+                                </li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item py-2 text-danger fw-bold" href="#"><i class="fas fa-arrow-up me-2 fw-icon"></i> Escalate Issue</a></li>
+                            </ul>
+                        </div>
+                    </td>
+                </tr>
+                {% endfor %}
+                {% if not students %}
+                <tr>
+                    <td colspan="7" class="text-center py-5 text-muted">
+                        <i class="fas fa-shield-alt fa-3x mb-3 text-light"></i>
+                        <h5>No student records found in your jurisdiction.</h5>
+                    </td>
+                </tr>
+                {% endif %}
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Extracted Modals outside table to fix typing/focus bugs -->
+{% for student in students %}
+<div class="modal fade text-start" id="smsModal{{ student.student_id }}" tabindex="-1" style="z-index: 1060;">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow-lg" style="border-radius: 16px;">
+            <div class="modal-header border-0 pb-0">
+                <h5 class="fw-bold"><i class="fas fa-paper-plane text-primary me-2"></i>Send Rapid SMS Alert</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <form action="{{ url_for('trigger_sms', student_id=student.student_id) }}" method="POST">
+                <div class="modal-body py-4">
+                    <p class="text-muted mb-0">Pushing critical {{ student.problem_type }} intervention alert for <strong>{{ student.student_name }}</strong>.</p>
+                    <hr class="bg-light">
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold text-muted">TARGET PHONE NUMBER <span class="text-danger">*</span></label>
+                        <input type="text" name="manual_number" class="form-control form-control-lg border-primary shadow-sm" placeholder="e.g. +91 9876543210" required>
+                        <div class="form-text mt-2 text-dark"><i class="fas fa-info-circle text-primary me-1"></i> You can type here now! Input your mobile number.</div>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded border">
+                        <p class="small text-muted fw-bold mb-2"><i class="fas fa-cogs me-1"></i> TWILIO LIVE CREDENTIALS (RECOMMENDED)</p>
+                        <p class="small text-muted mb-3" style="font-size: 0.75rem;">Due to telecom laws, free networks block SMS to India (+91). For a guaranteed real SMS demo, temporarily enter your Twilio keys below. If omitted, we'll try a free network and mock it visually if it fails.</p>
+                        
+                        <div class="mb-2">
+                            <input type="text" name="twilio_sid" class="form-control form-control-sm" placeholder="Twilio Account SID (e.g., ACxxxxxx)">
+                        </div>
+                        <div class="mb-2">
+                            <input type="password" name="twilio_token" class="form-control form-control-sm" placeholder="Twilio Auth Token">
+                        </div>
+                        <div>
+                            <input type="text" name="twilio_sender" class="form-control form-control-sm" placeholder="Twilio Sender No (e.g., +1234567890)">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 bg-white rounded-bottom">
+                    <button type="button" class="btn btn-light shadow-sm" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary-premium shadow-lg">Launch Alert Now <i class="fas fa-fighter-jet ms-1"></i></button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endfor %}
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+    document.getElementById('searchInput').addEventListener('keyup', filterTable);
+    document.getElementById('riskFilter').addEventListener('change', filterTable);
+    document.getElementById('problemFilter').addEventListener('change', filterTable);
+
+    function filterTable() {
+        let searchValue = document.getElementById('searchInput').value.toLowerCase();
+        let riskValue = document.getElementById('riskFilter').value;
+        let probValue = document.getElementById('problemFilter').value;
+        
+        let table = document.getElementById('studentTable');
+        let trs = table.getElementsByTagName('tr');
+
+        for (let i = 1; i < trs.length; i++) {
+            let nameTd = trs[i].getElementsByTagName('td')[1];
+            let schoolTd = trs[i].getElementsByTagName('td')[2];
+            let riskTd = trs[i].getElementsByTagName('td')[3];
+            let probTd = trs[i].getElementsByTagName('td')[4];
+            
+            if (nameTd && riskTd && probTd && schoolTd) {
+                let textBlock = (nameTd.textContent + " " + schoolTd.textContent).toLowerCase();
+                let riskLevel = riskTd.getAttribute('data-risk');
+                let probText = probTd.textContent;
+                
+                let matchesSearch = textBlock.includes(searchValue);
+                let matchesRisk = (riskValue === 'all') || (riskLevel === riskValue);
+                let matchesProb = (probValue === 'all') || probText.includes(probValue);
+                
+                if (matchesSearch && matchesRisk && matchesProb) {
+                    trs[i].style.display = "";
+                } else {
+                    trs[i].style.display = "none";
+                }
+            }       
+        }
+    }
+</script>
+{% endblock %}

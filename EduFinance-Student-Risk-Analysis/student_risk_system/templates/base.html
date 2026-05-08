@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiskDetect | AI Guardian</title>
+    <!-- Bootstrap CSS for grid system -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <!-- Custom Premium Styling -->
+    <link href="{{ url_for('static', filename='css/premium.css') }}" rel="stylesheet">
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <div class="app-layout">
+        {% if current_user.is_authenticated %}
+        <aside class="app-sidebar">
+            <div class="sidebar-brand">
+                <div class="brand-icon"><i class="fas fa-bolt text-white"></i></div>
+                <span>RiskDetect</span>
+            </div>
+            
+            <ul class="sidebar-nav">
+                <li>
+                    <a href="{{ url_for('dashboard') }}" class="nav-item">
+                        <i class="fas fa-home fw-icon"></i> Dashboard
+                    </a>
+                </li>
+                <li>
+                    <a href="{{ url_for('analytics') }}" class="nav-item">
+                        <i class="fas fa-chart-pie fw-icon"></i> Analytics
+                    </a>
+                </li>
+                <li>
+                    <a href="{{ url_for('recommendations') }}" class="nav-item">
+                        <i class="fas fa-lightbulb fw-icon"></i> Solutions
+                    </a>
+                </li>
+                <li class="mt-auto">
+                    <a href="{{ url_for('authority_panel') }}" class="nav-item authority-link">
+                        <i class="fas fa-shield-alt fw-icon"></i> Authority Panel
+                    </a>
+                </li>
+            </ul>
+
+            <div class="sidebar-user">
+                <div class="user-avatar">{{ current_user.username[0] | upper }}</div>
+                <div class="user-info">
+                    <span class="user-name">{{ current_user.username }}</span>
+                    <span class="user-role">{{ current_user.role or 'User' }}</span>
+                </div>
+                <a href="{{ url_for('logout') }}" class="logout-btn" title="Logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                </a>
+            </div>
+        </aside>
+        {% endif %}
+        
+        <main class="app-main {% if not current_user.is_authenticated %}full-width{% endif %}">
+            {% if current_user.is_authenticated %}
+            <header class="app-header">
+                <div class="search-wrap">
+                    <i class="fas fa-search text-muted"></i>
+                    <input type="text" placeholder="Search students, alerts...">
+                </div>
+                <div class="header-actions">
+                    <div class="notification-bell">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge-dot"></span>
+                    </div>
+                </div>
+            </header>
+            {% endif %}
+            
+            <div class="content-wrapper {% if not current_user.is_authenticated %}p-0{% endif %}">
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        <div class="flash-container mb-4">
+                        {% for category, message in messages %}
+                            {% if "SIMULATED_SMS|" in message %}
+                                {% set sms_parts = message.split('|') %}
+                                <div class="premium-alert alert-success slide-down shadow-lg" style="border-left: 6px solid #10B981; max-width: 400px; position: fixed; top: 20px; right: 20px; z-index: 1050;">
+                                    <div class="d-flex flex-column w-100">
+                                        <div class="d-flex justify-content-between align-items-center mb-2">
+                                            <span class="fw-bold text-dark"><i class="fas fa-mobile-alt me-2 text-primary"></i> SMS Received!</span>
+                                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                                        </div>
+                                        <strong class="small text-muted mb-1">To: {{ sms_parts[1] }}</strong>
+                                        <div class="p-3 bg-light rounded text-dark fs-6" style="border-radius: 12px 12px 12px 0;">
+                                            {{ sms_parts[2] }}
+                                            <div class="mt-2 small text-muted text-end">Just now</div>
+                                        </div>
+                                        {% if sms_parts|length > 3 and sms_parts[3] %}
+                                        <div class="mt-2 text-danger" style="font-size: 0.8rem;">
+                                            <i class="fas fa-exclamation-triangle"></i> Textbelt Free Quota used.<br>Real network transmission mocked.
+                                        </div>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                            {% else %}
+                                <div class="premium-alert alert-{{ 'error' if category == 'danger' or category == 'error' else category }} slide-down">
+                                    <i class="fas fa-info-circle me-2"></i> {{ message }}
+                                    <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert" aria-label="Close"></button>
+                                </div>
+                            {% endif %}
+                        {% endfor %}
+                        </div>
+                    {% endif %}
+                {% endwith %}
+
+                <div class="fade-in-up">
+                    {% block content %}{% endblock %}
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Set active state on sidebar links automatically based on URL
+        document.addEventListener("DOMContentLoaded", function() {
+            const currentPath = window.location.pathname;
+            const navLinks = document.querySelectorAll('.sidebar-nav a.nav-item');
+            navLinks.forEach(link => {
+                if(link.getAttribute('href') === currentPath) {
+                    link.classList.add('active');
+                }
+            });
+            // Auto dismiss alerts
+            setTimeout(() => {
+                document.querySelectorAll('.premium-alert').forEach(el => {
+                    el.style.opacity = '0';
+                    setTimeout(() => el.remove(), 300);
+                });
+            }, 4000);
+        });
+    </script>
+    <style>
+        .fw-icon { width: 20px; text-align: center; }
+    </style>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

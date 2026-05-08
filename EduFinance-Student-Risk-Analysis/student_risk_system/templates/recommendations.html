@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-5">
+    <div>
+        <h2 class="fw-bold mb-1">
+            Knowledge Base Solutions
+            {% if current_user.district != 'All' %}
+                <span class="badge bg-primary ms-2 align-top text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">{{ current_user.district }}</span>
+            {% else %}
+                <span class="badge bg-dark ms-2 align-top text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">STATE OVERVIEW</span>
+            {% endif %}
+        </h2>
+        <p class="text-muted mb-0">Curated interventions and financial aids dynamically suggested by the AI.</p>
+    </div>
+    <a href="#" class="btn btn-primary-premium shadow-sm"><i class="fas fa-plus me-2"></i>Add Intervention Strategy</a>
+</div>
+
+<div class="row fade-in-up">
+    {% for rec in recommendations %}
+    <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card-premium h-100 d-flex flex-column" style="animation-delay: {{ loop.index0 * 0.1 }}s">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge badge-pill-premium badge-blue shadow-sm pb-1 pt-1"><i class="fas fa-tag me-1"></i> {{ rec.type }}</span>
+                <div class="dropdown">
+                    <button class="btn btn-link text-muted p-0 text-decoration-none" data-bs-toggle="dropdown"><i class="fas fa-ellipsis-v px-2"></i></button>
+                    <ul class="dropdown-menu dropdown-menu-end shadow border-0 py-2">
+                        <li><a class="dropdown-item py-2" href="#"><i class="fas fa-edit me-2 text-primary fw-icon"></i> Edit Strategy</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item py-2 text-danger fw-bold" href="#"><i class="fas fa-trash-alt me-2 fw-icon"></i> Delete</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <h5 class="fw-bold text-dark mb-2 lh-base" style="font-size: 1.15rem;">{{ rec.name }}</h5>
+            
+            <div class="bg-light rounded p-3 mb-4 mt-auto border" style="border-color: rgba(0,0,0,0.05) !important;">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                    <span class="small text-muted fw-bold" style="letter-spacing: 0.5px; font-size: 0.70rem; text-transform: uppercase;">Eligibility Threshold</span>
+                </div>
+                <div class="fw-bold text-dark" style="font-size: 0.95rem;">
+                    {% if rec.income_limit == None %}
+                        <span class="text-success"><i class="fas fa-infinity me-1"></i> Universal Access</span>
+                    {% else %}
+                        <span class="text-primary"><i class="fas fa-wallet me-2"></i>₹{{ "{:,}".format(rec.income_limit) }} Max Family Income</span>
+                    {% endif %}
+                </div>
+            </div>
+            
+            <a href="{{ rec.link }}" target="_blank" class="btn btn-light w-100 border text-primary fw-bold transition" style="background: white;">
+                Access External Portal <i class="fas fa-external-link-alt ms-2 small"></i>
+            </a>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

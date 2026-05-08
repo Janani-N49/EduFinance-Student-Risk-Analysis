@@ -1,0 +1,396 @@
+Unnamed: 0,student_id,school,sex,age,address_type,family_size,parent_status,mother_education,father_education,mother_job,father_job,school_choice_reason,guardian,travel_time,study_time,class_failures,school_support,family_support,extra_paid_classes,higher_ed,internet_access,family_relationship,health,absences,grade_1,grade_2,final_grade,parent_income,income_risk_score,avg_parent_education,education_risk_score,academic_risk_score,total_risk_score,risk_category,single_parent_risk,family_size_risk,internet_risk,parent_edu_risk,family_environment_risk_score,early_dropout_risk,risk_level
+0,1,GP,F,18,Urban,Greater than 3,Apart,4,4,at_home,teacher,course,mother,15 to 30 min.,2 to 5 hours,0,yes,no,no,yes,no,4,3,6,5,6,6,74742,2,4,1,2,5,Low Risk,0,1,1,0,0.5,1.625,Unknown
+1,2,GP,F,17,Urban,Greater than 3,Living together,1,1,at_home,other,course,father,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,5,3,4,5,5,6,5989527,1,1,3,2,6,Medium Risk,0,1,0,1,0.45,1.6175,Unknown
+2,3,GP,F,15,Urban,Less than or equal to 3,Living together,1,1,at_home,other,other,mother,<15 min.,2 to 5 hours,3,yes,no,yes,yes,yes,4,3,10,7,8,10,69356,3,1,3,3,9,High Risk,0,0,0,1,0.2,2.58,Unknown
+3,4,GP,F,15,Urban,Greater than 3,Living together,4,2,health,services,home,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,3,5,2,15,14,15,790523,1,3,2,1,4,Low Risk,0,1,0,0,0.25,1.0375,Unknown
+4,5,GP,F,16,Urban,Greater than 3,Living together,3,3,other,other,home,father,<15 min.,2 to 5 hours,0,no,yes,yes,yes,no,4,5,4,6,10,10,9732313,1,3,2,2,5,Low Risk,0,1,1,0,0.5,1.475,Unknown
+5,6,GP,M,16,Urban,Less than or equal to 3,Living together,4,3,services,other,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,5,10,15,15,15,2971322,1,3.5,1,3,5,Low Risk,0,0,0,0,0,1.65,Unknown
+6,7,GP,M,16,Urban,Less than or equal to 3,Living together,2,2,other,other,home,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,4,3,0,12,12,11,68376,3,2,3,1,7,Medium Risk,0,0,0,0,0,1.75,Unknown
+7,8,GP,F,17,Urban,Greater than 3,Apart,4,4,other,teacher,home,mother,15 to 30 min.,2 to 5 hours,0,yes,yes,no,yes,no,4,1,6,6,5,6,44013,3,4,1,2,6,Medium Risk,0,1,1,0,0.5,1.925,Unknown
+8,9,GP,M,15,Urban,Less than or equal to 3,Apart,3,2,services,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,1,0,16,18,19,1382157,1,2.5,2,1,4,Low Risk,0,0,0,0,0,1,High
+9,10,GP,M,15,Urban,Greater than 3,Living together,3,4,other,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,5,0,14,15,15,74830,2,3.5,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+10,11,GP,F,15,Urban,Greater than 3,Living together,4,4,teacher,health,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,3,2,0,10,8,9,67732,3,4,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+11,12,GP,F,15,Urban,Greater than 3,Living together,2,1,services,other,reputation,father,30 min. to 1 hour,5 to 10 hours,0,no,yes,no,yes,yes,5,4,4,10,12,12,2304474,1,1.5,3,2,6,Medium Risk,0,1,0,1,0.45,1.6175,Unknown
+12,13,GP,M,15,Urban,Less than or equal to 3,Living together,4,4,health,services,course,father,<15 min.,<2 hours,0,no,yes,yes,yes,yes,4,5,2,14,14,14,645593,1,4,1,1,3,Low Risk,0,0,0,0,0,0.85,High
+13,14,GP,M,15,Urban,Greater than 3,Living together,4,3,teacher,other,course,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,3,2,10,10,11,38219,3,3.5,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+14,15,GP,M,15,Urban,Greater than 3,Apart,2,2,other,other,home,other,<15 min.,5 to 10 hours,0,no,yes,no,yes,yes,4,3,0,14,16,16,274237,1,2,3,1,5,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+15,16,GP,F,16,Urban,Greater than 3,Living together,4,4,health,other,home,mother,<15 min.,<2 hours,0,no,yes,no,yes,yes,4,2,4,14,14,14,5650280,1,4,1,2,4,Low Risk,0,1,0,0,0.25,1.2875,Unknown
+16,17,GP,F,16,Urban,Greater than 3,Living together,4,4,services,services,reputation,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,3,2,6,13,14,14,66450,3,4,1,2,6,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+17,18,GP,F,16,Urban,Greater than 3,Living together,3,3,other,other,reputation,mother,30 min. to 1 hour,2 to 5 hours,0,yes,yes,no,yes,no,5,4,4,8,10,10,129929,1,3,2,2,5,Low Risk,0,1,1,0,0.5,1.475,Unknown
+18,19,GP,M,17,Urban,Greater than 3,Living together,3,2,services,services,course,mother,<15 min.,<2 hours,3,no,yes,no,yes,yes,5,5,16,6,5,5,2454803,1,2.5,2,3,6,Medium Risk,0,1,0,0,0.25,1.8375,Unknown
+19,20,GP,M,16,Urban,Less than or equal to 3,Living together,4,3,health,other,home,father,<15 min.,<2 hours,0,no,no,yes,yes,yes,3,5,4,8,10,10,71070,2,3.5,1,2,5,Low Risk,0,0,0,0,0,1.55,Unknown
+20,21,GP,M,15,Urban,Greater than 3,Living together,4,3,teacher,other,reputation,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,4,1,0,13,14,15,65326,3,3.5,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+21,22,GP,M,15,Urban,Greater than 3,Living together,4,4,health,health,other,father,<15 min.,<2 hours,0,no,yes,yes,yes,yes,5,5,0,12,15,15,826700,1,4,1,1,3,Low Risk,0,1,0,0,0.25,0.8875,High
+22,23,GP,M,16,Urban,Less than or equal to 3,Living together,4,2,teacher,other,course,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,4,5,2,15,15,16,66132,3,3,2,1,6,Medium Risk,0,0,0,0,0,1.6,Unknown
+23,24,GP,M,16,Urban,Less than or equal to 3,Living together,2,2,other,other,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,yes,no,yes,yes,5,5,0,13,13,12,4528576,1,2,3,1,5,Low Risk,0,0,0,0,0,1.15,Unknown
+24,25,GP,F,15,Rural,Greater than 3,Living together,2,4,services,health,course,mother,<15 min.,5 to 10 hours,0,yes,yes,yes,yes,yes,4,5,2,10,9,8,71954,2,3,2,1,5,Low Risk,0,1,0,0,0.25,1.3375,Unknown
+25,26,GP,F,16,Urban,Greater than 3,Living together,2,2,services,services,home,mother,<15 min.,<2 hours,2,no,yes,yes,yes,yes,1,5,14,6,9,8,303503,1,2,3,3,7,Medium Risk,0,1,0,0,0.25,1.9875,Unknown
+26,27,GP,M,15,Urban,Greater than 3,Living together,2,2,other,other,home,mother,<15 min.,<2 hours,0,no,yes,yes,yes,yes,4,5,2,12,12,11,71690,2,2,3,1,6,Medium Risk,0,1,0,0,0.25,1.4875,Unknown
+27,28,GP,M,15,Urban,Greater than 3,Living together,4,2,health,services,other,mother,<15 min.,<2 hours,0,no,no,yes,yes,yes,2,1,4,15,16,15,556276,1,3,2,2,5,Low Risk,0,1,0,0,0.25,1.4375,Unknown
+28,29,GP,M,16,Urban,Less than or equal to 3,Apart,3,4,services,other,home,mother,<15 min.,2 to 5 hours,0,yes,yes,no,yes,yes,5,5,4,11,11,11,3651322,1,3.5,1,2,4,Low Risk,0,0,0,0,0,1.25,Unknown
+29,30,GP,M,16,Urban,Greater than 3,Living together,4,4,teacher,teacher,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,5,16,10,12,11,71490,2,4,1,3,6,Medium Risk,0,1,0,0,0.25,1.9875,Unknown
+30,31,GP,M,15,Urban,Greater than 3,Living together,4,4,health,services,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,5,0,9,11,12,4147945,1,4,1,1,3,Low Risk,0,1,0,0,0.25,0.8875,High
+31,32,GP,M,15,Urban,Greater than 3,Living together,4,4,services,services,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,yes,no,yes,yes,4,5,0,17,16,17,1454172,1,4,1,1,3,Low Risk,0,1,0,0,0.25,0.8875,High
+32,33,GP,M,15,Rural,Greater than 3,Living together,4,3,teacher,at_home,course,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,4,5,0,17,16,16,924291,1,3.5,1,1,3,Low Risk,0,1,0,0,0.25,0.8875,High
+33,34,GP,M,15,Urban,Less than or equal to 3,Living together,3,3,other,other,course,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,5,2,0,8,10,12,2438306,1,3,2,1,4,Low Risk,0,0,0,0,0,1,High
+34,35,GP,M,16,Urban,Greater than 3,Living together,3,2,other,other,home,mother,<15 min.,<2 hours,0,no,yes,yes,yes,yes,5,5,0,12,14,15,72420,2,2.5,2,1,5,Low Risk,0,1,0,0,0.25,1.3375,Unknown
+35,36,GP,F,15,Urban,Greater than 3,Living together,2,3,other,other,other,father,15 to 30 min.,<2 hours,0,no,yes,no,yes,no,3,5,0,8,7,6,72296,2,2.5,2,1,5,Low Risk,0,1,1,0,0.5,1.375,Unknown
+36,37,GP,M,15,Urban,Less than or equal to 3,Living together,4,3,teacher,services,home,mother,<15 min.,5 to 10 hours,0,no,yes,no,yes,yes,5,4,2,15,16,18,1618129,1,3.5,1,1,3,Low Risk,0,0,0,0,0,0.85,High
+37,38,GP,M,16,Rural,Greater than 3,Apart,4,4,other,teacher,reputation,mother,15 to 30 min.,5 to 10 hours,0,no,yes,no,yes,yes,2,5,7,15,16,15,65036,3,4,1,2,6,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+38,39,GP,F,15,Rural,Greater than 3,Living together,3,4,services,health,course,mother,<15 min.,5 to 10 hours,0,yes,yes,yes,yes,yes,4,5,2,12,12,11,3343221,1,3.5,1,1,3,Low Risk,0,1,0,0,0.25,0.8875,High
+39,40,GP,F,15,Rural,Greater than 3,Living together,2,2,at_home,other,reputation,mother,<15 min.,<2 hours,0,yes,yes,yes,yes,no,4,2,8,14,13,13,392247,1,2,3,2,6,Medium Risk,0,1,1,0,0.5,1.625,Unknown
+40,41,GP,F,16,Urban,Less than or equal to 3,Living together,2,2,other,other,home,mother,15 to 30 min.,2 to 5 hours,1,no,yes,no,yes,yes,3,3,25,7,10,11,65244,3,2,3,3,9,High Risk,0,0,0,0,0,2.55,Unknown
+41,42,GP,M,15,Urban,Less than or equal to 3,Living together,4,4,teacher,other,home,other,<15 min.,<2 hours,0,no,yes,no,yes,yes,5,5,8,12,12,12,490898,1,4,1,2,4,Low Risk,0,0,0,0,0,1.25,Unknown
+42,43,GP,M,15,Urban,Greater than 3,Living together,4,4,services,teacher,course,father,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,4,5,2,19,18,18,66252,3,4,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+43,44,GP,M,15,Urban,Greater than 3,Living together,2,2,services,services,course,father,<15 min.,<2 hours,0,yes,yes,no,yes,yes,5,1,0,8,8,11,70396,2,2,3,1,6,Medium Risk,0,1,0,0,0.25,1.4875,Unknown
+44,45,GP,F,16,Urban,Less than or equal to 3,Living together,2,2,other,at_home,course,father,15 to 30 min.,2 to 5 hours,1,yes,no,no,yes,yes,4,5,14,10,10,9,290025,1,2,3,3,7,Medium Risk,0,0,0,0,0,1.95,Unknown
+45,46,GP,F,15,Urban,Less than or equal to 3,Apart,4,3,other,other,course,mother,<15 min.,2 to 5 hours,0,yes,yes,yes,yes,yes,5,5,8,8,8,6,74064,2,3.5,1,2,5,Low Risk,0,0,0,0,0,1.55,Unknown
+46,47,GP,F,16,Urban,Less than or equal to 3,Apart,3,3,other,services,home,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,2,3,12,11,12,11,48097,3,3,2,3,8,High Risk,0,0,0,0,0,2.4,Unknown
+47,48,GP,M,16,Urban,Greater than 3,Living together,4,3,health,services,reputation,mother,<15 min.,>10 hours,0,no,no,no,yes,yes,4,2,4,19,19,20,73840,2,3.5,1,2,5,Low Risk,0,1,0,0,0.25,1.5875,Unknown
+48,49,GP,M,15,Urban,Greater than 3,Living together,4,2,teacher,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,no,4,5,2,15,15,14,44670,3,3,2,1,6,Medium Risk,0,1,1,0,0.5,1.675,Unknown
+49,50,GP,F,15,Urban,Greater than 3,Living together,4,4,services,teacher,other,father,<15 min.,2 to 5 hours,1,yes,yes,no,yes,yes,4,3,2,7,7,7,757817,1,4,1,2,4,Low Risk,0,1,0,0,0.25,1.2875,Unknown
+50,51,GP,F,16,Urban,Less than or equal to 3,Living together,2,2,services,services,course,mother,30 min. to 1 hour,2 to 5 hours,0,no,yes,yes,yes,yes,4,4,2,12,13,13,2620342,1,2,3,1,5,Low Risk,0,0,0,0,0,1.15,Unknown
+51,52,GP,F,15,Urban,Less than or equal to 3,Living together,4,2,health,other,other,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,5,2,11,13,13,73210,2,3,2,1,5,Low Risk,0,0,0,0,0,1.3,Unknown
+52,53,GP,M,15,Urban,Less than or equal to 3,Apart,4,2,health,health,other,father,15 to 30 min.,<2 hours,1,no,no,no,yes,no,5,5,6,11,11,10,222175,1,3,2,3,6,Medium Risk,0,0,1,0,0.25,1.8375,Unknown
+53,54,GP,F,15,Urban,Greater than 3,Living together,4,4,services,services,course,mother,<15 min.,<2 hours,0,yes,yes,yes,yes,yes,3,5,0,8,10,11,71886,2,4,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+54,55,GP,F,15,Urban,Less than or equal to 3,Apart,3,3,other,other,other,mother,<15 min.,<2 hours,0,no,no,yes,yes,yes,5,1,6,10,13,13,1189645,1,3,2,2,5,Low Risk,0,0,0,0,0,1.4,Unknown
+55,56,GP,F,16,Urban,Greater than 3,Apart,2,1,other,other,other,mother,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,5,2,8,8,9,10,66138,3,1.5,3,2,8,High Risk,0,1,0,1,0.45,2.2175,Unknown
+56,57,GP,F,15,Urban,Greater than 3,Apart,4,3,services,services,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,1,0,14,15,15,75212,2,3.5,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+57,58,GP,M,15,Urban,Greater than 3,Living together,4,4,teacher,health,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,no,3,5,4,14,15,15,73910,2,4,1,2,5,Low Risk,0,1,1,0,0.5,1.625,Unknown
+58,59,GP,M,15,Urban,Less than or equal to 3,Living together,1,2,other,at_home,home,father,<15 min.,2 to 5 hours,0,yes,yes,no,yes,yes,4,5,2,9,10,9,73082,2,1.5,3,1,6,Medium Risk,0,0,0,1,0.2,1.48,Unknown
+59,60,GP,F,16,Urban,Greater than 3,Living together,4,2,services,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,4,5,2,15,16,16,69942,2,3,2,1,5,Low Risk,0,1,0,0,0.25,1.3375,Unknown
+60,61,GP,F,16,Rural,Greater than 3,Living together,4,4,health,teacher,other,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,no,2,4,6,10,11,11,7096066,1,4,1,2,4,Low Risk,0,1,1,0,0.5,1.325,Unknown
+61,62,GP,F,16,Urban,Greater than 3,Living together,1,1,services,services,course,father,>1 hour,<2 hours,0,yes,yes,no,yes,yes,5,5,6,10,8,11,71778,2,1,3,2,7,Medium Risk,0,1,0,1,0.45,1.9175,Unknown
+62,63,GP,F,16,Urban,Less than or equal to 3,Living together,1,2,other,services,reputation,father,<15 min.,2 to 5 hours,0,yes,no,no,yes,yes,4,1,4,8,10,9,67448,3,1.5,3,2,8,High Risk,0,0,0,1,0.2,2.18,Unknown
+63,64,GP,F,16,Urban,Greater than 3,Living together,4,3,teacher,health,home,mother,<15 min.,5 to 10 hours,0,yes,yes,yes,yes,yes,3,4,2,10,9,9,71594,2,3.5,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+64,65,GP,F,15,Urban,Less than or equal to 3,Living together,4,3,services,services,reputation,father,<15 min.,2 to 5 hours,0,yes,no,no,yes,yes,4,2,0,10,10,10,5064162,1,3.5,1,1,3,Low Risk,0,0,0,0,0,0.85,High
+65,66,GP,F,16,Urban,Less than or equal to 3,Living together,4,3,teacher,services,course,mother,30 min. to 1 hour,2 to 5 hours,0,no,yes,no,yes,yes,5,1,2,16,15,15,34416,3,3.5,1,1,5,Low Risk,0,0,0,0,0,1.45,Unknown
+66,67,GP,M,15,Urban,Greater than 3,Apart,4,4,other,services,reputation,mother,<15 min.,>10 hours,0,no,yes,no,yes,yes,1,3,4,13,13,12,82521,2,4,1,2,5,Low Risk,0,1,0,0,0.25,1.5875,Unknown
+67,68,GP,F,16,Urban,Greater than 3,Living together,3,1,services,other,course,mother,<15 min.,>10 hours,0,yes,yes,yes,yes,yes,4,5,4,7,7,6,68584,3,2,3,2,8,High Risk,0,1,0,0,0.25,2.1875,Unknown
+68,69,GP,F,15,Rural,Less than or equal to 3,Living together,2,2,health,services,reputation,mother,15 to 30 min.,2 to 5 hours,0,yes,yes,yes,yes,yes,4,4,2,8,9,8,68636,3,2,3,1,7,Medium Risk,0,0,0,0,0,1.75,Unknown
+69,70,GP,F,15,Rural,Less than or equal to 3,Living together,3,1,other,other,reputation,father,15 to 30 min.,>10 hours,0,no,yes,no,yes,yes,4,3,12,16,16,16,57108,3,2,3,3,9,High Risk,0,0,0,0,0,2.55,Unknown
+70,71,GP,M,16,Urban,Greater than 3,Living together,3,1,other,other,reputation,father,15 to 30 min.,>10 hours,0,no,yes,yes,yes,yes,4,5,0,13,15,15,90384,1,2,3,1,5,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+71,72,GP,M,15,Urban,Greater than 3,Living together,4,2,other,other,course,mother,<15 min.,>10 hours,0,no,no,no,yes,yes,3,3,0,10,10,10,75446,2,3,2,1,5,Low Risk,0,1,0,0,0.25,1.3375,Unknown
+72,73,GP,F,15,Rural,Greater than 3,Living together,1,1,other,other,reputation,mother,<15 min.,2 to 5 hours,2,yes,yes,no,yes,yes,3,5,2,8,6,5,73670,2,1,3,3,8,High Risk,0,1,0,1,0.45,2.3175,Unknown
+73,74,GP,M,16,Urban,Greater than 3,Living together,3,1,other,other,reputation,mother,<15 min.,<2 hours,0,no,no,no,yes,no,5,5,2,12,12,14,150681,1,2,3,1,5,Low Risk,0,1,1,0,0.5,1.225,Unknown
+74,75,GP,F,16,Urban,Greater than 3,Living together,3,3,other,services,home,mother,<15 min.,2 to 5 hours,0,yes,yes,yes,yes,yes,4,5,54,11,12,11,72674,2,3,2,3,7,Medium Risk,0,1,0,0,0.25,2.1375,Unknown
+75,76,GP,M,15,Urban,Greater than 3,Living together,4,3,teacher,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,5,6,9,9,10,8259996,1,3.5,1,2,4,Low Risk,0,1,0,0,0.25,1.2875,Unknown
+76,77,GP,M,15,Urban,Greater than 3,Living together,4,0,teacher,other,course,mother,15 to 30 min.,>10 hours,0,no,no,no,yes,yes,3,1,8,11,11,10,73316,2,2,3,2,7,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+77,78,GP,F,16,Urban,Greater than 3,Living together,2,2,other,other,reputation,mother,<15 min.,>10 hours,0,no,no,yes,yes,yes,5,3,0,11,11,11,2713855,1,2,3,1,5,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+78,79,GP,M,17,Urban,Greater than 3,Living together,2,1,other,other,home,mother,15 to 30 min.,<2 hours,3,yes,yes,no,no,yes,4,3,2,8,8,10,75458,2,1.5,3,3,8,High Risk,0,1,0,1,0.45,2.3175,Unknown
+79,80,GP,F,16,Urban,Greater than 3,Living together,3,4,at_home,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,2,3,12,5,5,5,31830,3,3.5,1,3,7,Medium Risk,0,1,0,0,0.25,2.2875,Unknown
+80,81,GP,M,15,Urban,Greater than 3,Living together,2,3,other,services,course,father,<15 min.,<2 hours,0,yes,yes,yes,yes,yes,3,3,2,10,12,12,66976,3,2.5,2,1,6,Medium Risk,0,1,0,0,0.25,1.6375,Unknown
+81,82,GP,M,15,Urban,Greater than 3,Living together,2,3,other,other,home,mother,<15 min.,5 to 10 hours,0,yes,no,yes,yes,yes,5,5,4,11,10,11,979482,1,2.5,2,2,5,Low Risk,0,1,0,0,0.25,1.4375,Unknown
+82,83,GP,F,15,Urban,Less than or equal to 3,Living together,3,2,services,other,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,5,10,7,6,6,75460,2,2.5,2,3,7,Medium Risk,0,0,0,0,0,2.1,Unknown
+83,84,GP,M,15,Urban,Less than or equal to 3,Living together,2,2,services,services,home,mother,15 to 30 min.,2 to 5 hours,0,no,no,yes,yes,yes,5,4,4,15,15,15,378648,1,2,3,2,6,Medium Risk,0,0,0,0,0,1.55,Unknown
+84,85,GP,F,15,Urban,Greater than 3,Living together,1,1,other,other,home,father,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,4,4,2,9,10,10,69456,3,1,3,1,7,Medium Risk,0,1,0,1,0.45,1.8175,Unknown
+85,86,GP,F,15,Urban,Greater than 3,Living together,4,4,services,services,reputation,father,15 to 30 min.,2 to 5 hours,2,no,no,yes,yes,yes,4,5,6,7,9,8,69024,3,4,1,3,7,Medium Risk,0,1,0,0,0.25,2.2875,Unknown
+86,87,GP,F,16,Urban,Less than or equal to 3,Living together,2,2,at_home,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,no,4,2,4,8,7,6,66826,3,2,3,2,8,High Risk,0,0,1,0,0.25,2.1875,Unknown
+87,88,GP,F,15,Urban,Greater than 3,Living together,4,2,other,other,reputation,mother,<15 min.,5 to 10 hours,0,no,yes,no,yes,yes,5,1,4,13,14,14,73156,2,3,2,2,6,Medium Risk,0,1,0,0,0.25,1.7375,Unknown
+88,89,GP,M,16,Urban,Greater than 3,Living together,2,2,services,other,reputation,father,15 to 30 min.,2 to 5 hours,1,no,no,yes,yes,yes,4,3,12,11,10,10,1959160,1,2,3,3,7,Medium Risk,0,1,0,0,0.25,1.9875,Unknown
+89,90,GP,M,16,Urban,Less than or equal to 3,Apart,4,4,teacher,health,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,no,4,5,18,8,6,7,65224,3,4,1,3,7,Medium Risk,0,0,1,0,0.25,2.2875,Unknown
+90,91,GP,F,16,Urban,Greater than 3,Living together,3,3,other,other,home,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,4,0,7,7,8,73638,2,3,2,1,5,Low Risk,0,1,0,0,0.25,1.3375,Unknown
+91,92,GP,F,15,Urban,Greater than 3,Living together,4,3,services,other,reputation,mother,<15 min.,<2 hours,0,no,no,yes,yes,yes,4,1,4,16,17,18,68852,3,3.5,1,2,6,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+92,93,GP,F,16,Urban,Less than or equal to 3,Living together,3,1,other,other,home,father,<15 min.,2 to 5 hours,0,yes,yes,no,yes,no,3,2,4,7,6,6,65526,3,2,3,2,8,High Risk,0,0,1,0,0.25,2.1875,Unknown
+93,94,GP,F,16,Urban,Greater than 3,Living together,4,2,teacher,services,home,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,1,0,11,10,10,72392,2,3,2,1,5,Low Risk,0,1,0,0,0.25,1.3375,Unknown
+94,95,GP,M,15,Urban,Less than or equal to 3,Living together,2,2,services,health,reputation,mother,<15 min.,>10 hours,0,no,yes,no,yes,yes,4,4,6,11,13,14,75230,2,2,3,2,7,Medium Risk,0,0,0,0,0,1.85,Unknown
+95,96,GP,F,15,Rural,Greater than 3,Living together,1,1,at_home,other,home,mother,15 to 30 min.,>10 hours,1,yes,yes,yes,yes,yes,3,1,2,7,10,10,34426,3,1,3,2,8,High Risk,0,1,0,1,0.45,2.2175,Unknown
+96,97,GP,M,16,Rural,Greater than 3,Living together,4,3,services,other,reputation,mother,15 to 30 min.,<2 hours,0,yes,yes,no,yes,yes,3,4,2,11,15,15,74462,2,3.5,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+97,98,GP,F,16,Urban,Greater than 3,Living together,2,1,other,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,no,4,5,2,8,9,10,71166,2,1.5,3,1,6,Medium Risk,0,1,1,1,0.7,1.555,Unknown
+98,99,GP,F,16,Urban,Greater than 3,Living together,4,4,other,other,reputation,mother,<15 min.,<2 hours,0,no,no,no,yes,yes,5,1,6,11,14,14,590011,1,4,1,2,4,Low Risk,0,1,0,0,0.25,1.2875,Unknown
+99,100,GP,F,16,Urban,Greater than 3,Living together,4,3,other,at_home,course,mother,<15 min.,5 to 10 hours,0,yes,yes,yes,yes,yes,5,3,0,7,9,8,68516,3,3.5,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+100,101,GP,M,16,Urban,Greater than 3,Living together,4,4,services,services,other,mother,<15 min.,<2 hours,0,yes,yes,yes,yes,yes,4,4,14,7,7,5,332874,1,4,1,3,5,Low Risk,0,1,0,0,0.25,1.6875,Unknown
+101,102,GP,M,16,Urban,Greater than 3,Living together,4,4,services,teacher,other,father,<15 min.,5 to 10 hours,0,no,yes,no,yes,yes,4,4,0,16,17,17,71422,2,4,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+102,103,GP,M,15,Urban,Greater than 3,Living together,4,4,services,other,course,mother,<15 min.,<2 hours,0,no,yes,no,yes,yes,5,5,4,10,13,14,71956,2,4,1,2,5,Low Risk,0,1,0,0,0.25,1.5875,Unknown
+103,104,GP,F,15,Urban,Greater than 3,Living together,3,2,services,other,home,mother,15 to 30 min.,2 to 5 hours,0,yes,yes,yes,yes,yes,4,2,26,7,6,6,74644,2,2.5,2,3,7,Medium Risk,0,1,0,0,0.25,2.1375,Unknown
+104,105,GP,M,15,Urban,Greater than 3,Apart,3,4,services,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,1,0,16,18,18,71626,2,3.5,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+105,106,GP,F,15,Urban,Greater than 3,Apart,3,3,other,health,reputation,father,<15 min.,>10 hours,0,yes,no,no,yes,no,4,4,10,10,11,11,85950,2,3,2,3,7,Medium Risk,0,1,1,0,0.5,2.175,Unknown
+106,107,GP,F,15,Urban,Greater than 3,Living together,2,2,other,other,course,mother,<15 min.,>10 hours,0,yes,yes,yes,yes,yes,5,3,8,7,8,8,75370,2,2,3,2,7,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+107,108,GP,M,16,Urban,Greater than 3,Living together,3,3,services,other,home,father,<15 min.,5 to 10 hours,0,no,yes,no,yes,yes,5,5,2,16,18,18,216662,1,3,2,1,4,Low Risk,0,1,0,0,0.25,1.0375,Unknown
+108,109,GP,M,15,Rural,Greater than 3,Living together,4,4,other,other,home,father,>1 hour,>10 hours,0,no,yes,yes,yes,yes,1,1,6,10,13,13,68470,3,4,1,2,6,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+109,110,GP,F,16,Urban,Less than or equal to 3,Living together,4,4,health,health,other,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,5,4,4,14,15,16,70826,2,4,1,2,5,Low Risk,0,0,0,0,0,1.55,Unknown
+110,111,GP,M,15,Urban,Less than or equal to 3,Apart,4,4,teacher,teacher,course,mother,<15 min.,<2 hours,0,no,no,no,yes,yes,5,4,6,18,19,19,3352170,1,4,1,2,4,Low Risk,0,0,0,0,0,1.25,Unknown
+111,112,GP,F,16,Rural,Greater than 3,Living together,3,3,services,other,reputation,father,<15 min.,5 to 10 hours,1,yes,yes,no,yes,yes,4,2,0,7,10,10,66794,3,3,2,2,7,Medium Risk,0,1,0,0,0.25,2.0375,Unknown
+112,113,GP,F,16,Urban,Greater than 3,Living together,2,2,at_home,other,home,mother,<15 min.,2 to 5 hours,1,yes,no,no,yes,yes,3,5,6,10,13,13,146041,1,2,3,3,7,Medium Risk,0,1,0,0,0.25,1.9875,Unknown
+113,114,GP,M,15,Urban,Less than or equal to 3,Living together,4,2,teacher,other,course,mother,<15 min.,<2 hours,0,no,no,no,yes,yes,3,3,10,18,19,19,73788,2,3,2,3,7,Medium Risk,0,0,0,0,0,2.1,Unknown
+114,115,GP,M,15,Rural,Greater than 3,Living together,2,1,health,services,reputation,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,5,5,8,9,9,9,64912,3,1.5,3,2,8,High Risk,0,1,0,1,0.45,2.2175,Unknown
+115,116,GP,M,16,Urban,Greater than 3,Living together,4,4,teacher,teacher,course,father,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,5,5,2,15,15,16,69540,3,4,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+116,117,GP,M,15,Urban,Greater than 3,Living together,4,4,other,teacher,reputation,father,15 to 30 min.,2 to 5 hours,0,no,yes,no,yes,no,4,2,2,11,13,14,563449,1,4,1,1,3,Low Risk,0,1,1,0,0.5,0.925,High
+117,118,GP,M,16,Urban,Greater than 3,Living together,3,3,other,services,home,father,15 to 30 min.,<2 hours,0,no,no,no,yes,yes,5,5,0,13,14,13,606300,1,3,2,1,4,Low Risk,0,1,0,0,0.25,1.0375,Unknown
+118,119,GP,M,17,Rural,Greater than 3,Living together,1,3,other,other,course,father,30 min. to 1 hour,2 to 5 hours,1,no,yes,no,yes,yes,5,5,20,9,7,8,65560,3,2,3,3,9,High Risk,0,1,0,0,0.25,2.5875,Unknown
+119,120,GP,M,15,Urban,Greater than 3,Living together,3,4,other,other,reputation,father,<15 min.,<2 hours,0,no,no,no,yes,yes,3,4,6,14,13,13,76449,2,3.5,1,2,5,Low Risk,0,1,0,0,0.25,1.5875,Unknown
+120,121,GP,F,15,Urban,Greater than 3,Living together,1,2,at_home,services,course,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,3,1,2,16,15,15,430866,1,1.5,3,1,5,Low Risk,0,1,0,1,0.45,1.2175,Unknown
+121,122,GP,M,15,Urban,Greater than 3,Living together,2,2,services,services,home,father,<15 min.,>10 hours,0,no,yes,yes,yes,yes,5,5,6,16,14,15,90266,1,2,3,2,6,Medium Risk,0,1,0,0,0.25,1.5875,Unknown
+122,123,GP,F,16,Urban,Less than or equal to 3,Living together,2,4,other,health,course,father,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,5,2,13,13,13,71434,2,3,2,1,5,Low Risk,0,0,0,0,0,1.3,Unknown
+123,124,GP,M,16,Urban,Greater than 3,Living together,4,4,health,other,course,mother,<15 min.,<2 hours,0,no,yes,no,yes,yes,3,5,18,14,11,13,70508,2,4,1,3,6,Medium Risk,0,1,0,0,0.25,1.9875,Unknown
+124,125,GP,F,16,Urban,Greater than 3,Living together,2,2,other,other,home,mother,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,5,5,0,8,7,8,68962,3,2,3,1,7,Medium Risk,0,1,0,0,0.25,1.7875,Unknown
+125,126,GP,M,15,Urban,Greater than 3,Living together,3,4,services,services,home,father,<15 min.,<2 hours,0,yes,no,no,yes,yes,5,5,0,13,13,12,2636349,1,3.5,1,1,3,Low Risk,0,1,0,0,0.25,0.8875,High
+126,127,GP,F,15,Urban,Less than or equal to 3,Apart,3,4,other,other,home,mother,<15 min.,2 to 5 hours,0,yes,no,no,yes,yes,5,1,0,7,10,11,2268248,1,3.5,1,1,3,Low Risk,0,0,0,0,0,0.85,High
+127,128,GP,F,19,Urban,Greater than 3,Living together,0,1,at_home,other,course,other,<15 min.,2 to 5 hours,3,no,yes,no,no,no,3,5,2,7,8,9,69372,3,0.5,3,3,9,High Risk,0,1,1,1,0.7,2.655,Unknown
+128,129,GP,M,18,Rural,Greater than 3,Living together,2,2,services,other,reputation,mother,<15 min.,<2 hours,2,no,yes,no,yes,yes,3,4,0,7,4,0,56924,3,2,3,2,8,High Risk,0,1,0,0,0.25,2.1875,Unknown
+129,130,GP,M,16,Rural,Greater than 3,Living together,4,4,teacher,teacher,course,mother,<15 min.,<2 hours,0,no,no,yes,yes,yes,3,4,8,18,18,18,72772,2,4,1,2,5,Low Risk,0,1,0,0,0.25,1.5875,Unknown
+130,131,GP,F,15,Rural,Greater than 3,Living together,3,4,services,teacher,course,father,15 to 30 min.,5 to 10 hours,2,no,yes,no,yes,yes,4,5,0,12,0,0,73358,2,3.5,1,2,5,Low Risk,0,1,0,0,0.25,1.5875,Unknown
+131,132,GP,F,15,Urban,Greater than 3,Living together,1,1,at_home,other,course,mother,30 min. to 1 hour,<2 hours,0,no,yes,no,yes,yes,4,4,0,8,0,0,70036,2,1,3,1,6,Medium Risk,0,1,0,1,0.45,1.5175,Unknown
+132,133,GP,F,17,Urban,Less than or equal to 3,Living together,2,2,other,other,course,father,<15 min.,<2 hours,0,no,yes,no,yes,yes,3,5,12,10,13,12,73320,2,2,3,3,8,High Risk,0,0,0,0,0,2.25,Unknown
+133,134,GP,F,16,Urban,Greater than 3,Apart,3,4,services,other,course,father,<15 min.,<2 hours,0,no,no,no,yes,yes,3,5,16,12,11,11,71210,2,3.5,1,3,6,Medium Risk,0,1,0,0,0.25,1.9875,Unknown
+134,135,GP,M,15,Rural,Greater than 3,Living together,3,4,at_home,teacher,course,mother,>1 hour,2 to 5 hours,0,no,yes,no,yes,no,5,5,0,9,0,0,73104,2,3.5,1,1,4,Low Risk,0,1,1,0,0.5,1.225,Unknown
+135,136,GP,F,15,Urban,Greater than 3,Living together,4,4,services,at_home,course,mother,<15 min.,5 to 10 hours,0,no,yes,no,yes,yes,4,5,0,11,0,0,74428,2,4,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+136,137,GP,M,17,Rural,Greater than 3,Living together,3,4,at_home,other,course,mother,30 min. to 1 hour,2 to 5 hours,0,no,no,no,yes,no,5,5,0,10,0,0,69764,3,3.5,1,1,5,Low Risk,0,1,1,0,0.5,1.525,Unknown
+137,138,GP,F,16,Urban,Greater than 3,Apart,3,3,other,other,course,other,15 to 30 min.,<2 hours,2,no,yes,no,yes,yes,4,5,0,4,0,0,66378,3,3,2,2,7,Medium Risk,0,1,0,0,0.25,2.0375,Unknown
+138,139,GP,M,16,Urban,Less than or equal to 3,Living together,1,1,services,other,course,mother,<15 min.,2 to 5 hours,1,no,no,no,yes,no,4,5,0,14,12,12,67452,3,1,3,2,8,High Risk,0,0,1,1,0.45,2.2175,Unknown
+139,140,GP,F,15,Urban,Greater than 3,Living together,4,4,teacher,teacher,course,mother,15 to 30 min.,<2 hours,0,no,no,no,yes,yes,4,5,0,16,16,15,73932,2,4,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+140,141,GP,M,15,Urban,Greater than 3,Living together,4,3,teacher,services,course,father,15 to 30 min.,>10 hours,0,yes,yes,no,yes,yes,2,3,0,7,9,0,66008,3,3.5,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+141,142,GP,M,16,Urban,Less than or equal to 3,Living together,2,2,services,services,reputation,father,15 to 30 min.,<2 hours,2,no,yes,no,yes,yes,2,2,8,9,9,9,66722,3,2,3,3,9,High Risk,0,0,0,0,0,2.55,Unknown
+142,143,GP,F,15,Urban,Greater than 3,Living together,4,4,teacher,services,course,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,5,2,9,11,11,101047,1,4,1,1,3,Low Risk,0,1,0,0,0.25,0.8875,High
+143,144,GP,F,16,Urban,Less than or equal to 3,Living together,1,1,at_home,at_home,course,mother,<15 min.,<2 hours,0,no,no,no,yes,yes,3,1,2,14,14,13,5922905,1,1,3,1,5,Low Risk,0,0,0,1,0.2,1.18,Unknown
+144,145,GP,M,17,Urban,Greater than 3,Living together,2,1,other,other,home,mother,<15 min.,<2 hours,3,no,yes,no,yes,yes,5,5,0,5,0,0,270773,1,1.5,3,3,7,Medium Risk,0,1,0,1,0.45,2.0175,Unknown
+145,146,GP,F,15,Urban,Greater than 3,Living together,1,1,other,services,course,father,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,5,0,8,11,11,72138,2,1,3,1,6,Medium Risk,0,1,0,1,0.45,1.5175,Unknown
+146,147,GP,F,15,Urban,Greater than 3,Living together,3,2,health,services,home,father,<15 min.,2 to 5 hours,3,no,yes,no,yes,yes,3,3,0,6,7,0,65416,3,2.5,2,3,8,High Risk,0,1,0,0,0.25,2.4375,Unknown
+147,148,GP,F,15,Urban,Greater than 3,Living together,1,2,at_home,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,5,2,10,11,11,69188,3,1.5,3,1,7,Medium Risk,0,1,0,1,0.45,1.8175,Unknown
+148,149,GP,M,16,Urban,Greater than 3,Living together,4,4,teacher,teacher,course,mother,<15 min.,<2 hours,0,no,yes,no,no,yes,3,5,0,7,6,0,68070,3,4,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+149,150,GP,M,15,Urban,Less than or equal to 3,Apart,2,1,services,other,course,mother,>1 hour,<2 hours,3,no,no,no,yes,yes,4,5,0,8,9,10,8280408,1,1.5,3,3,7,Medium Risk,0,0,0,1,0.2,1.98,Unknown
+150,151,GP,M,18,Urban,Less than or equal to 3,Living together,1,1,other,other,course,mother,<15 min.,<2 hours,3,no,no,no,no,yes,2,4,0,6,5,0,73574,2,1,3,3,8,High Risk,0,0,0,1,0.2,2.28,Unknown
+151,152,GP,M,16,Urban,Less than or equal to 3,Living together,2,1,at_home,other,course,mother,<15 min.,<2 hours,1,no,no,no,yes,no,4,5,6,12,13,14,71690,2,1.5,3,3,8,High Risk,0,0,1,1,0.45,2.3175,Unknown
+152,153,GP,F,15,Rural,Greater than 3,Living together,3,3,services,services,reputation,other,15 to 30 min.,5 to 10 hours,2,no,yes,yes,yes,yes,4,3,8,10,10,10,66632,3,3,2,3,8,High Risk,0,1,0,0,0.25,2.4375,Unknown
+153,154,GP,M,19,Urban,Greater than 3,Living together,3,2,services,at_home,home,mother,<15 min.,<2 hours,3,no,yes,no,no,yes,4,4,0,5,0,0,74922,2,2.5,2,3,7,Medium Risk,0,1,0,0,0.25,2.1375,Unknown
+154,155,GP,F,17,Urban,Greater than 3,Living together,4,4,other,teacher,course,mother,<15 min.,<2 hours,0,yes,yes,no,yes,no,4,4,0,11,11,12,68992,3,4,1,1,5,Low Risk,0,1,1,0,0.5,1.525,Unknown
+155,156,GP,M,15,Rural,Greater than 3,Living together,2,3,at_home,services,course,mother,<15 min.,2 to 5 hours,0,yes,no,yes,yes,no,4,1,2,11,8,8,6578778,1,2.5,2,1,4,Low Risk,0,1,1,0,0.5,1.075,Unknown
+156,157,GP,M,17,Rural,Less than or equal to 3,Living together,1,2,other,other,reputation,mother,<15 min.,<2 hours,0,no,no,no,yes,no,2,5,8,16,12,13,36117,3,1.5,3,2,8,High Risk,0,0,1,1,0.45,2.2175,Unknown
+157,158,GP,F,18,Rural,Greater than 3,Living together,1,1,at_home,other,course,mother,30 min. to 1 hour,<2 hours,3,no,yes,no,yes,no,5,4,6,9,8,10,3907114,1,1,3,3,7,Medium Risk,0,1,1,1,0.7,2.055,Unknown
+158,159,GP,M,16,Rural,Greater than 3,Living together,2,2,at_home,other,course,mother,30 min. to 1 hour,<2 hours,0,no,no,no,yes,no,4,3,2,17,15,15,67348,3,2,3,1,7,Medium Risk,0,1,1,0,0.5,1.825,Unknown
+159,160,GP,M,16,Urban,Greater than 3,Living together,3,3,other,services,course,father,<15 min.,2 to 5 hours,1,no,yes,yes,yes,yes,4,5,4,10,12,12,191035,1,3,2,2,5,Low Risk,0,1,0,0,0.25,1.4375,Unknown
+160,161,GP,M,17,Rural,Less than or equal to 3,Living together,2,1,at_home,other,course,mother,15 to 30 min.,<2 hours,2,no,no,no,no,yes,3,5,0,7,6,0,6252651,1,1.5,3,2,6,Medium Risk,0,0,0,1,0.2,1.58,Unknown
+161,162,GP,M,15,Rural,Greater than 3,Living together,3,2,other,other,course,mother,15 to 30 min.,2 to 5 hours,2,yes,yes,no,yes,yes,4,3,6,5,9,7,216427,1,2.5,2,3,6,Medium Risk,0,1,0,0,0.25,1.8375,Unknown
+162,163,GP,M,16,Urban,Less than or equal to 3,Living together,1,2,other,other,course,mother,15 to 30 min.,<2 hours,1,no,no,no,yes,no,4,5,0,7,0,0,72828,2,1.5,3,2,7,Medium Risk,0,0,1,1,0.45,1.9175,Unknown
+163,164,GP,M,17,Urban,Greater than 3,Living together,1,3,at_home,services,course,father,<15 min.,<2 hours,0,no,no,no,no,yes,5,2,2,10,10,10,75468,2,2,3,1,6,Medium Risk,0,1,0,0,0.25,1.4875,Unknown
+164,165,GP,M,17,Rural,Less than or equal to 3,Living together,1,1,other,services,course,mother,>1 hour,2 to 5 hours,3,no,no,no,no,no,5,5,0,5,8,7,69122,3,1,3,3,9,High Risk,0,0,1,1,0.45,2.6175,Unknown
+165,166,GP,M,16,Urban,Greater than 3,Living together,3,2,services,services,course,mother,15 to 30 min.,<2 hours,1,no,yes,no,no,no,4,2,16,12,11,12,73634,2,2.5,2,3,7,Medium Risk,0,1,1,0,0.5,2.175,Unknown
+166,167,GP,M,16,Urban,Greater than 3,Living together,2,2,other,other,course,father,<15 min.,2 to 5 hours,0,no,no,no,no,yes,4,4,4,10,10,10,8780759,1,2,3,2,6,Medium Risk,0,1,0,0,0.25,1.5875,Unknown
+167,168,GP,F,16,Urban,Greater than 3,Living together,4,2,health,services,home,father,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,4,3,0,14,15,16,67782,3,3,2,1,6,Medium Risk,0,1,0,0,0.25,1.6375,Unknown
+168,169,GP,F,16,Urban,Greater than 3,Living together,2,2,other,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,4,0,6,7,0,69600,3,2,3,1,7,Medium Risk,0,1,0,0,0.25,1.7875,Unknown
+169,170,GP,F,16,Urban,Greater than 3,Living together,4,4,health,health,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,3,0,14,14,14,71976,2,4,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+170,171,GP,M,16,Urban,Greater than 3,Living together,3,4,other,other,course,father,30 min. to 1 hour,<2 hours,2,no,yes,no,yes,yes,3,2,0,6,5,0,75831,2,3.5,1,2,5,Low Risk,0,1,0,0,0.25,1.5875,Unknown
+171,172,GP,M,16,Urban,Greater than 3,Living together,1,0,other,other,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,3,2,13,15,16,65500,3,0.5,3,1,7,Medium Risk,0,1,0,1,0.45,1.8175,Unknown
+172,173,GP,M,17,Urban,Less than or equal to 3,Living together,4,4,teacher,other,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,5,0,13,11,10,66830,3,4,1,1,5,Low Risk,0,0,0,0,0,1.45,Unknown
+173,174,GP,F,16,Urban,Greater than 3,Living together,1,3,at_home,services,home,mother,<15 min.,2 to 5 hours,3,no,no,no,yes,yes,4,3,0,8,7,0,66324,3,2,3,3,9,High Risk,0,1,0,0,0.25,2.5875,Unknown
+174,175,GP,F,16,Urban,Less than or equal to 3,Living together,3,3,other,other,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,4,4,10,11,9,1092686,1,3,2,2,5,Low Risk,0,0,0,0,0,1.4,Unknown
+175,176,GP,M,17,Urban,Less than or equal to 3,Living together,4,3,teacher,other,course,mother,15 to 30 min.,2 to 5 hours,0,no,no,yes,yes,yes,4,4,4,10,9,9,709613,1,3.5,1,2,4,Low Risk,0,0,0,0,0,1.25,Unknown
+176,177,GP,F,16,Urban,Greater than 3,Living together,2,2,services,other,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,no,yes,yes,yes,3,5,2,13,13,11,70436,2,2,3,1,6,Medium Risk,0,1,0,0,0.25,1.4875,Unknown
+177,178,GP,M,17,Urban,Greater than 3,Living together,3,3,other,other,reputation,father,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,4,4,4,6,5,6,141051,1,3,2,2,5,Low Risk,0,1,0,0,0.25,1.4375,Unknown
+178,179,GP,M,16,Rural,Greater than 3,Living together,4,2,teacher,services,other,mother,<15 min.,<2 hours,0,no,yes,no,yes,yes,4,3,10,10,8,9,66368,3,3,2,3,8,High Risk,0,1,0,0,0.25,2.4375,Unknown
+179,180,GP,M,17,Urban,Greater than 3,Living together,4,3,other,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,5,2,4,10,10,11,67582,3,3.5,1,2,6,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+180,181,GP,M,16,Urban,Greater than 3,Living together,4,3,teacher,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,3,3,10,9,8,8,66484,3,3.5,1,3,7,Medium Risk,0,1,0,0,0.25,2.2875,Unknown
+181,182,GP,M,16,Urban,Greater than 3,Living together,3,3,services,other,home,mother,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,4,3,2,12,13,12,983332,1,3,2,1,4,Low Risk,0,1,0,0,0.25,1.0375,Unknown
+182,183,GP,F,17,Urban,Greater than 3,Living together,2,4,services,services,reputation,father,<15 min.,2 to 5 hours,0,no,yes,no,yes,no,5,5,0,16,17,17,73154,2,3,2,1,5,Low Risk,0,1,1,0,0.5,1.375,Unknown
+183,184,GP,F,17,Urban,Less than or equal to 3,Living together,3,3,other,other,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,5,1,56,9,9,8,70006,2,3,2,3,7,Medium Risk,0,0,0,0,0,2.1,Unknown
+184,185,GP,F,16,Urban,Greater than 3,Living together,3,2,other,other,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,1,1,14,12,13,12,74204,2,2.5,2,3,7,Medium Risk,0,1,0,0,0.25,2.1375,Unknown
+185,186,GP,M,17,Urban,Greater than 3,Living together,3,3,services,services,other,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,4,4,12,12,12,11,69146,3,3,2,3,8,High Risk,0,1,0,0,0.25,2.4375,Unknown
+186,187,GP,M,16,Urban,Greater than 3,Living together,1,2,services,services,other,mother,<15 min.,<2 hours,0,no,yes,yes,yes,yes,3,3,2,11,12,11,66580,3,1.5,3,1,7,Medium Risk,0,1,0,1,0.45,1.8175,Unknown
+187,188,GP,M,16,Urban,Less than or equal to 3,Living together,2,1,other,other,course,mother,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,4,5,0,15,15,15,65172,3,1.5,3,1,7,Medium Risk,0,0,0,1,0.2,1.78,Unknown
+188,189,GP,F,17,Urban,Greater than 3,Apart,3,3,health,other,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,3,3,6,8,7,9,143648,1,3,2,2,5,Low Risk,0,1,0,0,0.25,1.4375,Unknown
+189,190,GP,M,17,Rural,Greater than 3,Living together,1,2,at_home,other,home,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,no,3,3,4,8,9,10,6030812,1,1.5,3,2,6,Medium Risk,0,1,1,1,0.7,1.655,Unknown
+190,191,GP,F,16,Urban,Greater than 3,Living together,2,3,services,services,course,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,4,2,10,11,12,13,66743,3,2.5,2,3,8,High Risk,0,1,0,0,0.25,2.4375,Unknown
+191,192,GP,F,17,Urban,Greater than 3,Living together,1,1,at_home,services,course,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,5,3,0,8,8,9,68040,3,1,3,1,7,Medium Risk,0,1,0,1,0.45,1.8175,Unknown
+192,193,GP,M,17,Urban,Greater than 3,Living together,1,2,at_home,services,other,other,15 to 30 min.,2 to 5 hours,0,no,no,yes,yes,yes,4,5,12,7,8,8,68170,3,1.5,3,3,9,High Risk,0,1,0,1,0.45,2.6175,Unknown
+193,194,GP,M,16,Rural,Greater than 3,Living together,3,3,services,services,reputation,mother,<15 min.,<2 hours,0,no,yes,no,yes,yes,4,5,8,8,9,10,72162,2,3,2,2,6,Medium Risk,0,1,0,0,0.25,1.7375,Unknown
+194,195,GP,M,16,Urban,Greater than 3,Living together,2,3,other,other,home,father,15 to 30 min.,<2 hours,0,no,no,no,yes,yes,5,3,0,13,14,14,65404,3,2.5,2,1,6,Medium Risk,0,1,0,0,0.25,1.6375,Unknown
+195,196,GP,F,17,Urban,Less than or equal to 3,Living together,2,4,services,services,course,father,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,4,5,0,14,15,15,2820631,1,3,2,1,4,Low Risk,0,0,0,0,0,1,High
+196,197,GP,M,17,Urban,Greater than 3,Living together,4,4,services,teacher,home,mother,<15 min.,<2 hours,0,no,no,no,yes,yes,5,5,4,17,15,16,65914,3,4,1,2,6,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+197,198,GP,M,16,Rural,Less than or equal to 3,Living together,3,3,teacher,other,home,father,30 min. to 1 hour,<2 hours,0,no,yes,yes,yes,yes,3,3,8,9,9,10,66710,3,3,2,2,7,Medium Risk,0,0,0,0,0,2,Unknown
+198,199,GP,F,17,Urban,Greater than 3,Living together,4,4,services,teacher,home,mother,15 to 30 min.,<2 hours,1,no,yes,no,yes,yes,4,2,24,18,18,18,156573,1,4,1,3,5,Low Risk,0,1,0,0,0.25,1.6875,Unknown
+199,200,GP,F,16,Urban,Less than or equal to 3,Living together,4,4,teacher,teacher,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,3,0,9,9,10,162164,1,4,1,1,3,Low Risk,0,0,0,0,0,0.85,High
+200,201,GP,F,16,Urban,Greater than 3,Living together,4,3,health,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,4,2,2,16,16,16,72348,2,3.5,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+201,202,GP,F,16,Urban,Greater than 3,Living together,2,3,other,other,reputation,mother,<15 min.,2 to 5 hours,0,yes,yes,yes,yes,no,4,4,6,8,10,10,96708,1,2.5,2,2,5,Low Risk,0,1,1,0,0.5,1.475,Unknown
+202,203,GP,F,17,Urban,Greater than 3,Living together,1,1,other,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,no,4,1,4,9,9,10,68770,3,1,3,2,8,High Risk,0,1,1,1,0.7,2.255,Unknown
+203,204,GP,F,17,Rural,Greater than 3,Living together,2,2,other,other,reputation,mother,<15 min.,<2 hours,0,no,yes,no,yes,yes,5,3,18,7,6,6,84522,2,2,3,3,8,High Risk,0,1,0,0,0.25,2.2875,Unknown
+204,205,GP,F,16,Rural,Greater than 3,Living together,2,2,services,services,reputation,mother,15 to 30 min.,>10 hours,0,no,yes,yes,yes,yes,5,5,6,10,10,11,66648,3,2,3,2,8,High Risk,0,1,0,0,0.25,2.1875,Unknown
+205,206,GP,F,17,Urban,Greater than 3,Living together,3,4,at_home,services,home,mother,<15 min.,5 to 10 hours,1,no,yes,yes,yes,yes,4,5,28,10,9,9,82352,2,3.5,1,3,6,Medium Risk,0,1,0,0,0.25,1.9875,Unknown
+206,207,GP,F,16,Urban,Greater than 3,Apart,3,1,services,other,course,mother,<15 min.,2 to 5 hours,3,no,yes,yes,yes,yes,2,4,5,7,7,7,31623,3,2,3,3,9,High Risk,0,1,0,0,0.25,2.5875,Unknown
+207,208,GP,F,16,Urban,Greater than 3,Living together,4,3,teacher,other,other,mother,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,1,1,10,11,12,13,69104,3,3.5,1,3,7,Medium Risk,0,1,0,0,0.25,2.2875,Unknown
+208,209,GP,F,16,Urban,Greater than 3,Living together,1,1,at_home,other,home,mother,15 to 30 min.,<2 hours,0,no,yes,yes,yes,no,4,5,6,9,9,10,979144,1,1,3,2,6,Medium Risk,0,1,1,1,0.7,1.655,Unknown
+209,210,GP,F,17,Rural,Greater than 3,Living together,4,3,teacher,other,reputation,mother,15 to 30 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,4,6,7,7,7,68754,3,3.5,1,2,6,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+210,211,GP,F,19,Urban,Greater than 3,Living together,3,3,other,other,reputation,other,<15 min.,>10 hours,0,no,yes,yes,yes,yes,4,3,10,8,8,8,2819037,1,3,2,3,6,Medium Risk,0,1,0,0,0.25,1.8375,Unknown
+211,212,GP,M,17,Urban,Less than or equal to 3,Living together,4,4,services,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,3,13,12,12,13,67420,3,4,1,3,7,Medium Risk,0,0,0,0,0,2.25,Unknown
+212,213,GP,F,16,Urban,Greater than 3,Apart,2,2,other,other,reputation,mother,<15 min.,2 to 5 hours,0,yes,yes,yes,yes,yes,3,4,0,12,13,14,3714714,1,2,3,1,5,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+213,214,GP,M,18,Urban,Greater than 3,Living together,2,2,services,other,home,mother,<15 min.,2 to 5 hours,1,no,yes,yes,yes,yes,4,5,15,6,7,8,72284,2,2,3,3,8,High Risk,0,1,0,0,0.25,2.2875,Unknown
+214,215,GP,F,17,Rural,Less than or equal to 3,Living together,4,4,services,other,other,mother,<15 min.,<2 hours,0,no,yes,yes,yes,no,5,3,12,8,10,10,5844480,1,4,1,3,5,Low Risk,0,0,1,0,0.25,1.6875,Unknown
+215,216,GP,F,17,Urban,Less than or equal to 3,Living together,3,2,other,other,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,no,yes,yes,yes,4,1,2,14,15,15,508274,1,2.5,2,1,4,Low Risk,0,0,0,0,0,1,High
+216,217,GP,F,17,Urban,Greater than 3,Living together,4,3,other,other,reputation,mother,<15 min.,2 to 5 hours,2,no,no,yes,yes,yes,3,1,22,6,6,4,67862,3,3.5,1,3,7,Medium Risk,0,1,0,0,0.25,2.2875,Unknown
+217,218,GP,M,18,Urban,Less than or equal to 3,Living together,3,3,services,health,home,father,<15 min.,2 to 5 hours,1,no,yes,yes,yes,yes,3,4,13,6,6,8,68150,3,3,2,3,8,High Risk,0,0,0,0,0,2.4,Unknown
+218,219,GP,F,17,Urban,Greater than 3,Living together,2,3,at_home,other,home,father,15 to 30 min.,<2 hours,0,no,yes,yes,yes,no,3,3,3,7,7,8,69678,3,2.5,2,2,7,Medium Risk,0,1,1,0,0.5,2.075,Unknown
+219,220,GP,F,17,Urban,Greater than 3,Living together,2,2,at_home,at_home,course,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,4,4,9,10,10,644694,1,2,3,2,6,Medium Risk,0,1,0,0,0.25,1.5875,Unknown
+220,221,GP,F,17,Rural,Greater than 3,Living together,2,1,at_home,services,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,yes,no,yes,yes,4,5,2,6,6,6,75208,2,1.5,3,1,6,Medium Risk,0,1,0,1,0.45,1.5175,Unknown
+221,222,GP,F,17,Urban,Greater than 3,Living together,1,1,at_home,other,reputation,mother,<15 min.,5 to 10 hours,1,no,yes,no,yes,no,4,5,0,6,5,0,68400,3,1,3,2,8,High Risk,0,1,1,1,0.7,2.255,Unknown
+222,223,GP,F,16,Urban,Greater than 3,Living together,2,3,services,teacher,other,mother,<15 min.,2 to 5 hours,0,yes,no,no,yes,yes,2,3,2,16,16,17,93932,1,2.5,2,1,4,Low Risk,0,1,0,0,0.25,1.0375,Unknown
+223,224,GP,M,18,Urban,Greater than 3,Living together,2,2,other,other,home,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,3,4,0,12,13,13,69386,3,2,3,1,7,Medium Risk,0,1,0,0,0.25,1.7875,Unknown
+224,225,GP,F,16,Urban,Greater than 3,Living together,4,4,teacher,services,home,mother,<15 min.,5 to 10 hours,0,no,yes,no,yes,yes,5,5,0,13,13,14,266122,1,4,1,1,3,Low Risk,0,1,0,0,0.25,0.8875,High
+225,226,GP,F,18,Rural,Greater than 3,Living together,3,1,other,other,reputation,mother,<15 min.,2 to 5 hours,1,no,no,no,yes,yes,5,4,16,9,8,7,1250871,1,2,3,3,7,Medium Risk,0,1,0,0,0.25,1.9875,Unknown
+226,227,GP,F,17,Urban,Greater than 3,Living together,3,2,other,other,course,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,5,3,10,16,15,15,8914304,1,2.5,2,3,6,Medium Risk,0,1,0,0,0.25,1.8375,Unknown
+227,228,GP,M,17,Urban,Less than or equal to 3,Living together,2,3,services,services,reputation,father,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,3,2,12,11,12,71148,2,2.5,2,1,5,Low Risk,0,0,0,0,0,1.3,Unknown
+228,229,GP,M,18,Urban,Less than or equal to 3,Living together,2,1,at_home,other,course,mother,>1 hour,2 to 5 hours,0,yes,yes,yes,yes,yes,4,3,14,10,8,9,67482,3,1.5,3,3,9,High Risk,0,0,0,1,0.2,2.58,Unknown
+229,230,GP,F,17,Urban,Greater than 3,Apart,2,1,other,other,course,mother,15 to 30 min.,5 to 10 hours,0,no,no,no,yes,yes,3,3,10,12,10,12,89407,2,1.5,3,3,8,High Risk,0,1,0,1,0.45,2.3175,Unknown
+230,231,GP,F,17,Urban,Less than or equal to 3,Living together,4,3,health,other,reputation,father,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,3,3,14,13,13,14,74370,2,3.5,1,3,6,Medium Risk,0,0,0,0,0,1.95,Unknown
+231,232,GP,M,17,Rural,Greater than 3,Living together,2,2,other,other,course,father,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,1,4,11,11,11,72422,2,2,3,2,7,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+232,233,GP,M,17,Urban,Greater than 3,Living together,4,4,teacher,teacher,reputation,mother,<15 min.,2 to 5 hours,0,yes,yes,no,yes,yes,4,2,14,11,9,9,403544,1,4,1,3,5,Low Risk,0,1,0,0,0.25,1.6875,Unknown
+233,234,GP,M,16,Urban,Greater than 3,Living together,4,4,health,other,reputation,father,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,1,2,14,13,13,67428,3,4,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+234,235,GP,M,16,Urban,Less than or equal to 3,Living together,1,1,other,other,home,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,3,5,18,9,7,6,6137814,1,1,3,3,7,Medium Risk,0,0,0,1,0.2,1.98,Unknown
+235,236,GP,M,16,Urban,Greater than 3,Living together,3,2,at_home,other,reputation,mother,15 to 30 min.,5 to 10 hours,0,no,no,no,yes,yes,5,2,10,11,9,10,74754,2,2.5,2,3,7,Medium Risk,0,1,0,0,0.25,2.1375,Unknown
+236,237,GP,M,17,Urban,Less than or equal to 3,Living together,2,2,other,other,home,father,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,4,4,4,14,13,13,975882,1,2,3,2,6,Medium Risk,0,0,0,0,0,1.55,Unknown
+237,238,GP,F,16,Urban,Greater than 3,Living together,2,1,other,other,home,mother,<15 min.,<2 hours,0,no,no,no,yes,yes,4,5,20,13,12,12,123649,1,1.5,3,3,7,Medium Risk,0,1,0,1,0.45,2.0175,Unknown
+238,239,GP,F,17,Rural,Greater than 3,Living together,2,1,at_home,services,course,mother,30 min. to 1 hour,2 to 5 hours,0,no,no,no,yes,no,2,3,2,13,11,11,881400,1,1.5,3,1,5,Low Risk,0,1,1,1,0.7,1.255,Unknown
+239,240,GP,M,18,Urban,Greater than 3,Living together,2,2,other,services,reputation,father,<15 min.,2 to 5 hours,1,no,no,no,no,yes,5,2,0,7,7,0,559926,1,2,3,2,6,Medium Risk,0,1,0,0,0.25,1.5875,Unknown
+240,241,GP,M,17,Urban,Less than or equal to 3,Living together,4,3,health,other,course,mother,15 to 30 min.,2 to 5 hours,0,no,no,no,yes,yes,2,5,14,12,12,12,68760,3,3.5,1,3,7,Medium Risk,0,0,0,0,0,2.25,Unknown
+241,242,GP,M,17,Rural,Less than or equal to 3,Apart,4,4,teacher,other,course,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,3,4,2,10,11,12,64990,3,4,1,1,5,Low Risk,0,0,0,0,0,1.45,Unknown
+242,243,GP,M,16,Urban,Less than or equal to 3,Living together,4,3,teacher,other,course,mother,<15 min.,<2 hours,0,no,no,no,yes,yes,5,3,0,6,0,0,68654,3,3.5,1,1,5,Low Risk,0,0,0,0,0,1.45,Unknown
+243,244,GP,M,16,Urban,Greater than 3,Living together,4,4,services,services,course,mother,<15 min.,<2 hours,0,no,no,no,yes,yes,5,5,0,13,12,12,67478,3,4,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+244,245,GP,F,18,Urban,Greater than 3,Living together,2,1,other,other,course,other,15 to 30 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,3,0,7,0,0,65162,3,1.5,3,1,7,Medium Risk,0,1,0,1,0.45,1.8175,Unknown
+245,246,GP,M,16,Urban,Greater than 3,Living together,2,1,other,other,course,mother,30 min. to 1 hour,<2 hours,0,no,no,no,yes,yes,4,4,6,18,18,18,65672,3,1.5,3,2,8,High Risk,0,1,0,1,0.45,2.2175,Unknown
+246,247,GP,M,17,Urban,Greater than 3,Living together,2,3,other,other,course,father,15 to 30 min.,<2 hours,0,no,no,no,yes,yes,5,2,4,12,12,13,74676,2,2.5,2,2,6,Medium Risk,0,1,0,0,0.25,1.7375,Unknown
+247,248,GP,M,22,Urban,Greater than 3,Living together,3,1,services,services,other,mother,<15 min.,<2 hours,3,no,no,no,no,yes,5,1,16,6,8,8,74934,2,2,3,3,8,High Risk,0,1,0,0,0.25,2.2875,Unknown
+248,249,GP,M,18,Rural,Less than or equal to 3,Living together,3,3,other,services,course,mother,<15 min.,2 to 5 hours,1,no,yes,no,yes,yes,4,5,8,3,5,5,66722,3,3,2,3,8,High Risk,0,0,0,0,0,2.4,Unknown
+249,250,GP,M,16,Urban,Greater than 3,Living together,0,2,other,other,other,mother,<15 min.,<2 hours,0,no,no,yes,yes,yes,4,5,0,13,15,15,3486007,1,1,3,1,5,Low Risk,0,1,0,1,0.45,1.2175,Unknown
+250,251,GP,M,18,Urban,Greater than 3,Living together,3,2,services,other,course,mother,15 to 30 min.,<2 hours,1,no,no,no,no,yes,4,5,0,6,8,8,71238,2,2.5,2,2,6,Medium Risk,0,1,0,0,0.25,1.7375,Unknown
+251,252,GP,M,16,Urban,Greater than 3,Living together,3,3,at_home,other,reputation,other,30 min. to 1 hour,2 to 5 hours,0,yes,yes,no,yes,yes,5,2,6,7,10,10,71576,2,3,2,2,6,Medium Risk,0,1,0,0,0.25,1.7375,Unknown
+252,253,GP,M,18,Urban,Greater than 3,Living together,2,1,services,services,other,mother,<15 min.,<2 hours,1,no,no,no,no,yes,3,5,4,6,9,8,75434,2,1.5,3,2,7,Medium Risk,0,1,0,1,0.45,1.9175,Unknown
+253,254,GP,M,16,Rural,Greater than 3,Living together,2,1,other,other,course,mother,15 to 30 min.,<2 hours,0,no,no,no,yes,no,3,3,0,8,9,8,69462,3,1.5,3,1,7,Medium Risk,0,1,1,1,0.7,1.855,Unknown
+254,255,GP,M,17,Rural,Greater than 3,Living together,2,1,other,other,course,mother,<15 min.,<2 hours,0,no,no,no,yes,yes,4,5,0,8,12,12,4122386,1,1.5,3,1,5,Low Risk,0,1,0,1,0.45,1.2175,Unknown
+255,256,GP,M,17,Urban,Less than or equal to 3,Living together,1,1,health,other,course,mother,15 to 30 min.,<2 hours,1,no,yes,no,yes,yes,4,5,2,7,9,8,73150,2,1,3,2,7,Medium Risk,0,0,0,1,0.2,1.88,Unknown
+256,257,GP,F,17,Urban,Less than or equal to 3,Living together,4,2,teacher,services,reputation,mother,<15 min.,>10 hours,0,no,yes,yes,yes,yes,4,4,6,14,12,13,592112,1,3,2,2,5,Low Risk,0,0,0,0,0,1.4,Unknown
+257,258,GP,M,19,Urban,Less than or equal to 3,Apart,4,3,services,at_home,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,4,1,12,11,11,11,74116,2,3.5,1,3,6,Medium Risk,0,0,0,0,0,1.95,Unknown
+258,259,GP,M,18,Urban,Greater than 3,Living together,2,1,other,other,home,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,5,4,8,15,14,14,2850156,1,1.5,3,2,6,Medium Risk,0,1,0,1,0.45,1.6175,Unknown
+259,260,GP,F,17,Urban,Less than or equal to 3,Living together,2,2,services,services,course,father,<15 min.,>10 hours,0,no,no,yes,yes,yes,3,2,0,10,9,0,74098,2,2,3,1,6,Medium Risk,0,0,0,0,0,1.45,Unknown
+260,261,GP,F,18,Urban,Greater than 3,Living together,4,3,services,other,home,father,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,3,2,21,17,18,18,65856,3,3.5,1,3,7,Medium Risk,0,1,0,0,0.25,2.2875,Unknown
+261,262,GP,M,18,Urban,Greater than 3,Living together,4,3,teacher,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,3,2,8,8,8,240098,1,3.5,1,1,3,Low Risk,0,1,0,0,0.25,0.8875,High
+262,263,GP,M,18,Rural,Greater than 3,Living together,3,2,other,other,course,mother,<15 min.,5 to 10 hours,0,no,no,no,yes,no,5,3,1,13,12,12,71900,2,2.5,2,1,5,Low Risk,0,1,1,0,0.5,1.375,Unknown
+263,264,GP,F,17,Urban,Greater than 3,Living together,3,3,other,other,home,mother,<15 min.,5 to 10 hours,0,no,no,no,yes,no,3,4,4,10,9,9,72592,2,3,2,2,6,Medium Risk,0,1,1,0,0.5,1.775,Unknown
+264,265,GP,F,18,Urban,Greater than 3,Living together,2,2,at_home,services,home,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,3,0,9,10,0,69682,3,2,3,1,7,Medium Risk,0,1,0,0,0.25,1.7875,Unknown
+265,266,GP,M,18,Rural,Less than or equal to 3,Apart,3,4,other,other,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,1,13,17,17,17,74472,2,3.5,1,3,6,Medium Risk,0,0,0,0,0,1.95,Unknown
+266,267,GP,M,17,Urban,Greater than 3,Living together,3,1,services,other,other,mother,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,5,5,2,9,9,10,70494,2,2,3,1,6,Medium Risk,0,1,0,0,0.25,1.4875,Unknown
+267,268,GP,F,18,Rural,Greater than 3,Living together,4,4,teacher,other,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,no,yes,yes,yes,4,4,8,12,10,11,373400,1,4,1,2,4,Low Risk,0,1,0,0,0.25,1.2875,Unknown
+268,269,GP,M,18,Urban,Greater than 3,Living together,4,2,health,other,reputation,father,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,5,10,10,9,10,74190,2,3,2,3,7,Medium Risk,0,1,0,0,0.25,2.1375,Unknown
+269,270,GP,F,18,Rural,Greater than 3,Living together,2,1,other,other,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,yes,no,no,yes,4,3,0,6,0,0,67380,3,1.5,3,1,7,Medium Risk,0,1,0,1,0.45,1.8175,Unknown
+270,271,GP,F,19,Urban,Greater than 3,Living together,3,3,other,services,home,other,<15 min.,2 to 5 hours,2,no,yes,yes,yes,yes,4,5,15,9,9,9,68932,3,3,2,3,8,High Risk,0,1,0,0,0.25,2.4375,Unknown
+271,272,GP,F,18,Urban,Greater than 3,Living together,2,3,other,services,reputation,father,<15 min.,>10 hours,0,no,yes,yes,yes,yes,4,2,4,15,14,14,170451,1,2.5,2,2,5,Low Risk,0,1,0,0,0.25,1.4375,Unknown
+272,273,GP,F,18,Urban,Less than or equal to 3,Living together,1,1,other,other,home,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,no,4,3,2,11,11,11,279059,1,1,3,1,5,Low Risk,0,0,1,1,0.45,1.2175,Unknown
+273,274,GP,M,17,Rural,Greater than 3,Living together,1,2,at_home,at_home,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,no,3,1,2,15,14,14,70850,2,1.5,3,1,6,Medium Risk,0,1,1,1,0.7,1.555,Unknown
+274,275,GP,F,17,Urban,Greater than 3,Living together,2,4,at_home,health,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,1,2,10,10,10,65310,3,3,2,1,6,Medium Risk,0,1,0,0,0.25,1.6375,Unknown
+275,276,GP,F,17,Urban,Less than or equal to 3,Living together,2,2,services,other,course,mother,15 to 30 min.,2 to 5 hours,0,yes,yes,yes,yes,yes,4,5,6,12,12,12,341511,1,2,3,2,6,Medium Risk,0,0,0,0,0,1.55,Unknown
+276,277,GP,F,18,Rural,Greater than 3,Apart,3,2,other,services,home,mother,15 to 30 min.,2 to 5 hours,0,no,no,no,no,yes,4,5,75,10,9,9,59136,3,2.5,2,3,8,High Risk,0,1,0,0,0.25,2.4375,Unknown
+277,278,GP,M,18,Urban,Greater than 3,Living together,4,4,teacher,services,home,mother,15 to 30 min.,<2 hours,0,no,no,yes,yes,yes,3,3,22,9,9,9,68610,3,4,1,3,7,Medium Risk,0,1,0,0,0.25,2.2875,Unknown
+278,279,GP,F,18,Urban,Greater than 3,Living together,4,4,health,health,reputation,father,<15 min.,2 to 5 hours,1,yes,yes,no,yes,yes,2,4,15,9,8,8,70556,2,4,1,3,6,Medium Risk,0,1,0,0,0.25,1.9875,Unknown
+279,280,GP,M,18,Urban,Less than or equal to 3,Living together,4,3,teacher,services,course,mother,15 to 30 min.,<2 hours,0,no,no,yes,yes,yes,4,1,8,10,11,10,49304,3,3.5,1,2,6,Medium Risk,0,0,0,0,0,1.85,Unknown
+280,281,GP,M,17,Urban,Less than or equal to 3,Apart,4,1,services,other,home,mother,15 to 30 min.,<2 hours,0,no,no,yes,yes,yes,4,5,30,8,8,8,65200,3,2.5,2,3,8,High Risk,0,0,0,0,0,2.4,Unknown
+281,282,GP,M,17,Urban,Less than or equal to 3,Apart,3,2,teacher,services,home,mother,<15 min.,<2 hours,1,no,no,no,yes,yes,4,3,19,11,9,10,66424,3,2.5,2,3,8,High Risk,0,0,0,0,0,2.4,Unknown
+282,283,GP,F,18,Rural,Less than or equal to 3,Living together,1,1,at_home,other,reputation,mother,15 to 30 min.,>10 hours,0,no,yes,yes,yes,no,5,3,1,12,12,12,427771,1,1,3,1,5,Low Risk,0,0,1,1,0.45,1.2175,Unknown
+283,284,GP,F,18,Urban,Greater than 3,Living together,1,1,other,other,home,mother,15 to 30 min.,2 to 5 hours,0,yes,no,no,yes,yes,5,4,4,8,9,10,3849885,1,1,3,2,6,Medium Risk,0,1,0,1,0.45,1.6175,Unknown
+284,285,GP,F,17,Urban,Greater than 3,Living together,2,2,other,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,5,5,4,10,9,11,2295842,1,2,3,2,6,Medium Risk,0,1,0,0,0.25,1.5875,Unknown
+285,286,GP,M,17,Urban,Greater than 3,Living together,1,1,other,other,reputation,father,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,4,4,2,12,10,11,67272,3,1,3,1,7,Medium Risk,0,1,0,1,0.45,1.8175,Unknown
+286,287,GP,F,18,Urban,Greater than 3,Living together,2,2,at_home,at_home,other,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,2,5,18,18,19,72538,2,2,3,2,7,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+287,288,GP,F,17,Urban,Greater than 3,Living together,1,1,services,teacher,reputation,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,3,6,13,12,12,73552,2,1,3,2,7,Medium Risk,0,1,0,1,0.45,1.9175,Unknown
+288,289,GP,M,18,Urban,Greater than 3,Living together,2,1,services,services,reputation,mother,<15 min.,5 to 10 hours,0,no,no,yes,yes,yes,4,2,6,15,14,14,73786,2,1.5,3,2,7,Medium Risk,0,1,0,1,0.45,1.9175,Unknown
+289,290,GP,M,18,Urban,Less than or equal to 3,Apart,4,4,teacher,teacher,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,2,9,15,13,15,65514,3,4,1,3,7,Medium Risk,0,0,0,0,0,2.25,Unknown
+290,291,GP,M,18,Urban,Greater than 3,Living together,4,2,teacher,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,5,11,12,11,11,222508,1,3,2,3,6,Medium Risk,0,1,0,0,0.25,1.8375,Unknown
+291,292,GP,F,17,Urban,Greater than 3,Living together,4,3,health,services,reputation,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,3,0,15,15,15,70694,2,3.5,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+292,293,GP,F,18,Urban,Less than or equal to 3,Living together,2,1,services,at_home,reputation,mother,<15 min.,2 to 5 hours,1,no,no,no,yes,yes,5,5,12,12,12,13,66862,3,1.5,3,3,9,High Risk,0,0,0,1,0.2,2.58,Unknown
+293,294,GP,F,17,Rural,Less than or equal to 3,Living together,3,1,services,other,reputation,mother,15 to 30 min.,>10 hours,0,no,yes,yes,yes,no,3,3,6,18,18,18,40450,3,2,3,2,8,High Risk,0,0,1,0,0.25,2.1875,Unknown
+294,295,GP,M,18,Rural,Less than or equal to 3,Living together,3,2,services,other,reputation,mother,15 to 30 min.,5 to 10 hours,0,no,yes,yes,yes,yes,5,4,8,14,13,14,73072,2,2.5,2,2,6,Medium Risk,0,0,0,0,0,1.7,Unknown
+295,296,GP,M,17,Urban,Greater than 3,Living together,3,3,health,other,home,mother,<15 min.,<2 hours,0,no,yes,yes,yes,yes,4,5,4,14,12,11,334956,1,3,2,2,5,Low Risk,0,1,0,0,0.25,1.4375,Unknown
+296,297,GP,F,19,Urban,Greater than 3,Living together,4,4,health,other,reputation,other,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,2,2,0,10,9,0,67922,3,4,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+297,298,GP,F,18,Urban,Less than or equal to 3,Living together,4,3,other,other,home,other,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,2,10,10,8,8,68294,3,3.5,1,3,7,Medium Risk,0,0,0,0,0,2.25,Unknown
+298,299,GP,F,18,Urban,Greater than 3,Living together,4,3,other,other,reputation,father,<15 min.,>10 hours,0,no,yes,yes,yes,yes,4,3,0,14,13,14,65782,3,3.5,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+299,300,GP,M,18,Urban,Less than or equal to 3,Living together,4,4,teacher,teacher,home,mother,<15 min.,<2 hours,0,no,yes,yes,yes,yes,1,1,5,16,15,16,107148,1,4,1,2,4,Low Risk,0,0,0,0,0,1.25,Unknown
+300,301,GP,F,18,Urban,Less than or equal to 3,Apart,4,4,health,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,yes,4,4,14,12,10,11,8811041,1,4,1,3,5,Low Risk,0,0,0,0,0,1.65,Unknown
+301,302,GP,M,17,Urban,Less than or equal to 3,Living together,4,4,other,teacher,home,father,15 to 30 min.,<2 hours,0,no,no,yes,yes,yes,4,5,0,11,11,10,75448,2,4,1,1,4,Low Risk,0,0,0,0,0,1.15,Unknown
+302,303,GP,F,17,Urban,Greater than 3,Living together,4,2,other,other,reputation,mother,15 to 30 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,3,0,15,12,14,55106,3,3,2,1,6,Medium Risk,0,1,0,0,0.25,1.6375,Unknown
+303,304,GP,F,17,Urban,Greater than 3,Living together,3,2,health,health,reputation,father,<15 min.,>10 hours,0,no,yes,yes,yes,yes,5,5,0,17,17,18,69416,3,2.5,2,1,6,Medium Risk,0,1,0,0,0.25,1.6375,Unknown
+304,305,GP,M,19,Urban,Greater than 3,Living together,3,3,other,other,home,other,<15 min.,2 to 5 hours,1,no,yes,no,yes,yes,4,3,20,15,14,13,351674,1,3,2,3,6,Medium Risk,0,1,0,0,0.25,1.8375,Unknown
+305,306,GP,F,18,Urban,Greater than 3,Living together,2,4,services,at_home,reputation,other,<15 min.,2 to 5 hours,1,no,yes,yes,yes,yes,4,3,8,14,12,12,3037290,1,3,2,3,6,Medium Risk,0,1,0,0,0.25,1.8375,Unknown
+306,307,GP,M,20,Urban,Greater than 3,Apart,3,2,services,other,course,other,<15 min.,<2 hours,0,no,no,no,yes,no,5,5,0,17,18,18,37890,3,2.5,2,1,6,Medium Risk,0,1,1,0,0.5,1.675,Unknown
+307,308,GP,M,19,Urban,Greater than 3,Living together,4,4,teacher,services,reputation,other,15 to 30 min.,<2 hours,1,no,yes,yes,yes,yes,4,4,38,8,9,8,75162,2,4,1,3,6,Medium Risk,0,1,0,0,0.25,1.9875,Unknown
+308,309,GP,M,19,Rural,Greater than 3,Living together,3,3,other,services,reputation,father,<15 min.,2 to 5 hours,1,no,no,no,yes,no,4,5,0,15,12,12,2313939,1,3,2,2,5,Low Risk,0,1,1,0,0.5,1.475,Unknown
+309,310,GP,F,19,Urban,Less than or equal to 3,Living together,1,1,at_home,other,reputation,other,<15 min.,2 to 5 hours,1,yes,yes,no,yes,yes,4,3,18,12,10,10,69980,2,1,3,3,8,High Risk,0,0,0,1,0.2,2.28,Unknown
+310,311,GP,F,19,Urban,Less than or equal to 3,Living together,1,2,services,services,home,other,<15 min.,2 to 5 hours,1,no,no,no,yes,no,4,3,0,9,9,0,457352,1,1.5,3,2,6,Medium Risk,0,0,1,1,0.45,1.6175,Unknown
+311,312,GP,F,19,Urban,Greater than 3,Living together,2,1,at_home,other,other,other,30 min. to 1 hour,2 to 5 hours,0,no,yes,no,no,yes,3,2,20,14,12,13,73188,2,1.5,3,3,8,High Risk,0,1,0,1,0.45,2.3175,Unknown
+312,313,GP,M,19,Urban,Greater than 3,Living together,1,2,other,services,course,other,<15 min.,2 to 5 hours,1,no,no,no,yes,yes,4,4,3,13,11,11,2025740,1,1.5,3,2,6,Medium Risk,0,1,0,1,0.45,1.6175,Unknown
+313,314,GP,F,19,Urban,Less than or equal to 3,Living together,3,2,services,other,reputation,other,15 to 30 min.,2 to 5 hours,1,no,yes,yes,yes,yes,4,1,22,13,10,11,44141,3,2.5,2,3,8,High Risk,0,0,0,0,0,2.4,Unknown
+314,315,GP,F,19,Urban,Greater than 3,Living together,1,1,at_home,health,home,other,<15 min.,5 to 10 hours,2,no,no,no,yes,yes,4,3,14,15,13,13,66818,3,1,3,3,9,High Risk,0,1,0,1,0.45,2.6175,Unknown
+315,316,GP,F,19,Rural,Greater than 3,Living together,2,3,other,other,reputation,other,<15 min.,5 to 10 hours,1,no,no,no,yes,yes,4,3,40,13,11,11,68448,3,2.5,2,3,8,High Risk,0,1,0,0,0.25,2.4375,Unknown
+316,317,GP,F,18,Urban,Greater than 3,Living together,2,1,services,other,course,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,1,0,8,8,0,73122,2,1.5,3,1,6,Medium Risk,0,1,0,1,0.45,1.5175,Unknown
+317,318,GP,F,18,Urban,Greater than 3,Living together,4,3,other,other,course,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,5,9,9,10,9,77782,2,3.5,1,3,6,Medium Risk,0,1,0,0,0.25,1.9875,Unknown
+318,319,GP,F,17,Rural,Greater than 3,Living together,3,4,at_home,services,course,father,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,5,0,11,11,10,4625431,1,3.5,1,1,3,Low Risk,0,1,0,0,0.25,0.8875,High
+319,320,GP,F,18,Urban,Greater than 3,Living together,4,4,teacher,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,5,2,11,11,11,66048,3,4,1,1,5,Low Risk,0,1,0,0,0.25,1.4875,Unknown
+320,321,GP,F,17,Urban,Greater than 3,Apart,4,3,services,services,course,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,5,5,23,13,13,13,69518,3,3.5,1,3,7,Medium Risk,0,1,0,0,0.25,2.2875,Unknown
+321,322,GP,F,17,Urban,Greater than 3,Living together,2,2,other,other,course,mother,<15 min.,2 to 5 hours,0,no,yes,no,yes,no,4,3,12,11,9,9,72630,2,2,3,3,8,High Risk,0,1,1,0,0.5,2.325,Unknown
+322,323,GP,F,17,Rural,Less than or equal to 3,Living together,2,2,services,services,course,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,3,3,3,11,11,11,66088,3,2,3,2,8,High Risk,0,0,0,0,0,2.15,Unknown
+323,324,GP,F,17,Urban,Greater than 3,Living together,3,1,services,services,course,father,<15 min.,5 to 10 hours,0,no,yes,no,yes,yes,3,5,1,12,14,15,73120,2,2,3,1,6,Medium Risk,0,1,0,0,0.25,1.4875,Unknown
+324,325,GP,F,17,Urban,Less than or equal to 3,Living together,0,2,at_home,at_home,home,father,15 to 30 min.,5 to 10 hours,0,no,no,no,yes,yes,3,2,0,16,15,15,71932,2,1,3,1,6,Medium Risk,0,0,0,1,0.2,1.48,Unknown
+325,326,GP,M,18,Urban,Greater than 3,Living together,4,4,other,other,course,mother,<15 min.,5 to 10 hours,0,no,no,no,yes,yes,4,3,3,9,12,11,74410,2,4,1,2,5,Low Risk,0,1,0,0,0.25,1.5875,Unknown
+326,327,GP,M,17,Urban,Greater than 3,Living together,3,3,other,services,reputation,mother,<15 min.,<2 hours,0,no,no,no,yes,yes,4,5,3,14,15,16,1476972,1,3,2,2,5,Low Risk,0,1,0,0,0.25,1.4375,Unknown
+327,328,GP,M,17,Rural,Greater than 3,Living together,2,2,services,other,course,mother,>1 hour,<2 hours,0,no,yes,no,yes,yes,4,4,8,11,10,10,5368369,1,2,3,2,6,Medium Risk,0,1,0,0,0.25,1.5875,Unknown
+328,329,GP,F,17,Urban,Greater than 3,Living together,4,4,teacher,services,course,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,5,4,7,10,9,9,70996,2,4,1,2,5,Low Risk,0,1,0,0,0.25,1.5875,Unknown
+329,330,GP,F,17,Urban,Greater than 3,Living together,4,4,teacher,teacher,course,mother,15 to 30 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,4,4,14,14,14,639409,1,4,1,2,4,Low Risk,0,1,0,0,0.25,1.2875,Unknown
+330,331,GP,M,18,Urban,Less than or equal to 3,Living together,2,2,other,other,course,mother,<15 min.,>10 hours,0,no,yes,no,yes,yes,4,5,2,9,8,8,74818,2,2,3,1,6,Medium Risk,0,0,0,0,0,1.45,Unknown
+331,332,GP,F,17,Rural,Greater than 3,Living together,2,4,at_home,other,course,father,<15 min.,5 to 10 hours,0,no,yes,no,yes,yes,4,5,7,12,14,14,4319486,1,3,2,2,5,Low Risk,0,1,0,0,0.25,1.4375,Unknown
+332,333,GP,F,18,Urban,Greater than 3,Living together,3,3,services,services,home,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,5,4,0,7,0,0,68204,3,3,2,1,6,Medium Risk,0,1,0,0,0.25,1.6375,Unknown
+333,334,GP,F,18,Urban,Less than or equal to 3,Living together,2,2,other,other,home,other,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,4,2,0,8,8,0,67126,3,2,3,1,7,Medium Risk,0,0,0,0,0,1.75,Unknown
+334,335,GP,F,18,Rural,Greater than 3,Living together,2,2,at_home,other,course,mother,15 to 30 min.,>10 hours,0,no,no,no,yes,no,4,4,0,10,9,0,74970,2,2,3,1,6,Medium Risk,0,1,1,0,0.5,1.525,Unknown
+335,336,GP,F,17,Urban,Greater than 3,Living together,3,4,services,other,course,mother,<15 min.,5 to 10 hours,0,no,no,no,yes,yes,4,5,16,16,15,15,187280,1,3.5,1,3,5,Low Risk,0,1,0,0,0.25,1.6875,Unknown
+336,337,GP,F,19,Rural,Greater than 3,Apart,3,1,services,at_home,home,other,<15 min.,5 to 10 hours,1,no,no,yes,yes,no,5,5,12,14,13,13,2480059,1,2,3,3,7,Medium Risk,0,1,1,0,0.5,2.025,Unknown
+337,338,GP,F,17,Urban,Greater than 3,Living together,3,2,other,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,2,0,7,8,0,70412,2,2.5,2,1,5,Low Risk,0,1,0,0,0.25,1.3375,Unknown
+338,339,GP,F,18,Urban,Less than or equal to 3,Living together,3,3,services,services,home,mother,<15 min.,>10 hours,0,no,yes,no,yes,yes,5,1,7,16,15,17,71272,2,3,2,2,6,Medium Risk,0,0,0,0,0,1.7,Unknown
+339,340,GP,F,17,Rural,Greater than 3,Apart,3,2,other,other,home,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,2,4,9,10,10,1127238,1,2.5,2,2,5,Low Risk,0,1,0,0,0.25,1.4375,Unknown
+340,341,GP,F,19,Urban,Greater than 3,Living together,2,1,services,services,home,other,<15 min.,5 to 10 hours,1,no,no,yes,yes,yes,4,3,4,11,12,11,66828,3,1.5,3,2,8,High Risk,0,1,0,1,0.45,2.2175,Unknown
+341,342,GP,M,18,Urban,Greater than 3,Living together,4,4,teacher,services,home,father,<15 min.,2 to 5 hours,1,no,yes,no,yes,yes,4,2,0,10,10,0,67362,3,4,1,2,6,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+342,343,GP,M,18,Urban,Less than or equal to 3,Living together,3,4,services,other,home,mother,<15 min.,2 to 5 hours,0,no,no,no,yes,yes,4,5,11,16,15,15,66204,3,3.5,1,3,7,Medium Risk,0,0,0,0,0,2.25,Unknown
+343,344,GP,F,17,Urban,Greater than 3,Apart,2,2,at_home,at_home,home,father,<15 min.,2 to 5 hours,1,no,yes,no,yes,yes,3,4,0,9,8,0,102199,1,2,3,2,6,Medium Risk,0,1,0,0,0.25,1.5875,Unknown
+344,345,GP,F,18,Urban,Greater than 3,Living together,2,3,at_home,other,course,mother,<15 min.,5 to 10 hours,0,no,yes,no,yes,yes,4,3,4,11,10,10,62050,3,2.5,2,2,7,Medium Risk,0,1,0,0,0.25,2.0375,Unknown
+345,346,GP,F,18,Urban,Greater than 3,Living together,3,2,other,services,other,mother,<15 min.,5 to 10 hours,0,no,no,no,yes,yes,5,1,7,13,13,14,74430,2,2.5,2,2,6,Medium Risk,0,1,0,0,0.25,1.7375,Unknown
+346,347,GP,M,18,Rural,Greater than 3,Living together,4,3,teacher,services,course,mother,<15 min.,5 to 10 hours,0,no,no,no,yes,yes,5,4,9,16,15,16,2957043,1,3.5,1,3,5,Low Risk,0,1,0,0,0.25,1.6875,Unknown
+347,348,GP,M,18,Urban,Greater than 3,Living together,4,3,teacher,other,course,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,5,5,0,10,10,9,74046,2,3.5,1,1,4,Low Risk,0,1,0,0,0.25,1.1875,Unknown
+348,349,GP,F,17,Urban,Greater than 3,Living together,4,3,health,other,reputation,mother,<15 min.,5 to 10 hours,0,no,yes,yes,yes,yes,4,4,0,13,15,15,95750,1,3.5,1,1,3,Low Risk,0,1,0,0,0.25,0.8875,High
+349,350,MS,M,18,Rural,Greater than 3,Living together,3,2,other,other,course,mother,15 to 30 min.,<2 hours,1,no,yes,no,yes,yes,2,5,10,11,13,13,72618,2,2.5,2,3,7,Medium Risk,0,1,0,0,0.25,2.1375,Unknown
+350,351,MS,M,19,Rural,Greater than 3,Living together,1,1,other,services,home,other,30 min. to 1 hour,2 to 5 hours,3,no,no,no,yes,yes,5,2,8,8,7,8,1804765,1,1,3,3,7,Medium Risk,0,1,0,1,0.45,2.0175,Unknown
+351,352,MS,M,17,Urban,Greater than 3,Living together,3,3,health,other,course,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,3,2,13,13,13,412832,1,3,2,1,4,Low Risk,0,1,0,0,0.25,1.0375,Unknown
+352,353,MS,M,18,Urban,Less than or equal to 3,Living together,1,3,at_home,services,course,mother,<15 min.,<2 hours,1,no,no,no,no,yes,4,3,7,8,7,8,69374,3,2,3,3,9,High Risk,0,0,0,0,0,2.55,Unknown
+353,354,MS,M,19,Rural,Greater than 3,Living together,1,1,other,other,home,other,30 min. to 1 hour,<2 hours,1,no,yes,no,yes,yes,4,5,4,8,8,8,4096888,1,1,3,2,6,Medium Risk,0,1,0,1,0.45,1.6175,Unknown
+354,355,MS,M,17,Rural,Greater than 3,Living together,4,3,services,other,home,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,2,4,13,11,11,74578,2,3.5,1,2,5,Low Risk,0,1,0,0,0.25,1.5875,Unknown
+355,356,MS,F,18,Urban,Greater than 3,Living together,3,3,services,services,course,father,<15 min.,2 to 5 hours,0,no,yes,no,yes,no,5,5,0,10,9,9,3275910,1,3,2,1,4,Low Risk,0,1,1,0,0.5,1.075,Unknown
+356,357,MS,F,17,Rural,Greater than 3,Living together,4,4,teacher,services,other,father,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,5,4,12,13,13,67880,3,4,1,2,6,Medium Risk,0,1,0,0,0.25,1.8875,Unknown
+357,358,MS,F,17,Urban,Less than or equal to 3,Apart,3,2,services,other,reputation,mother,15 to 30 min.,2 to 5 hours,0,no,no,no,yes,no,1,5,2,12,12,11,2284320,1,2.5,2,1,4,Low Risk,0,0,1,0,0.25,1.0375,Unknown
+358,359,MS,M,18,Urban,Less than or equal to 3,Living together,1,1,other,services,home,father,15 to 30 min.,<2 hours,0,no,no,no,yes,yes,3,3,4,10,10,10,74630,2,1,3,2,7,Medium Risk,0,0,0,1,0.2,1.88,Unknown
+359,360,MS,F,18,Urban,Less than or equal to 3,Living together,1,1,at_home,services,course,father,15 to 30 min.,5 to 10 hours,0,no,no,no,yes,yes,5,4,0,18,16,16,73314,2,1,3,1,6,Medium Risk,0,0,0,1,0.2,1.48,Unknown
+360,361,MS,F,18,Rural,Less than or equal to 3,Apart,1,4,at_home,other,course,mother,30 min. to 1 hour,2 to 5 hours,0,no,no,no,yes,no,4,5,0,13,13,13,65964,3,2.5,2,1,6,Medium Risk,0,0,1,0,0.25,1.6375,Unknown
+361,362,MS,M,18,Rural,Less than or equal to 3,Living together,1,1,at_home,other,other,mother,15 to 30 min.,2 to 5 hours,1,no,no,no,no,no,4,5,2,13,12,12,70682,2,1,3,2,7,Medium Risk,0,0,1,1,0.45,1.9175,Unknown
+362,363,MS,F,18,Urban,Greater than 3,Living together,3,3,services,services,other,mother,15 to 30 min.,2 to 5 hours,0,no,yes,no,yes,yes,4,3,0,11,11,10,34726,3,3,2,1,6,Medium Risk,0,1,0,0,0.25,1.6375,Unknown
+363,364,MS,F,17,Urban,Less than or equal to 3,Living together,4,4,at_home,at_home,course,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,2,1,0,16,15,15,73096,2,4,1,1,4,Low Risk,0,0,0,0,0,1.15,Unknown
+364,365,MS,F,17,Rural,Greater than 3,Living together,1,2,other,services,course,father,15 to 30 min.,2 to 5 hours,0,no,no,no,yes,no,3,3,0,12,11,12,70438,2,1.5,3,1,6,Medium Risk,0,1,1,1,0.7,1.555,Unknown
+365,366,MS,M,18,Rural,Greater than 3,Living together,1,3,at_home,other,course,mother,15 to 30 min.,2 to 5 hours,0,no,yes,yes,yes,no,3,3,4,10,10,10,72202,2,2,3,2,7,Medium Risk,0,1,1,0,0.5,1.925,Unknown
+366,367,MS,M,18,Urban,Less than or equal to 3,Living together,4,4,teacher,services,other,mother,15 to 30 min.,5 to 10 hours,0,no,no,yes,yes,yes,4,5,0,13,13,13,64960,3,4,1,1,5,Low Risk,0,0,0,0,0,1.45,Unknown
+367,368,MS,F,17,Rural,Greater than 3,Living together,1,1,other,services,reputation,mother,30 min. to 1 hour,<2 hours,1,no,yes,yes,yes,yes,5,1,0,7,6,0,158435,1,1,3,2,6,Medium Risk,0,1,0,1,0.45,1.6175,Unknown
+368,369,MS,F,18,Urban,Greater than 3,Living together,2,3,at_home,services,course,father,15 to 30 min.,<2 hours,0,no,yes,yes,yes,yes,5,4,0,11,10,10,73986,2,2.5,2,1,5,Low Risk,0,1,0,0,0.25,1.3375,Unknown
+369,370,MS,F,18,Rural,Greater than 3,Living together,4,4,other,teacher,other,father,30 min. to 1 hour,2 to 5 hours,0,no,yes,yes,yes,yes,3,5,10,14,12,11,107366,1,4,1,3,5,Low Risk,0,1,0,0,0.25,1.6875,Unknown
+370,371,MS,F,19,Urban,Less than or equal to 3,Living together,3,2,services,services,home,other,15 to 30 min.,2 to 5 hours,2,no,no,no,yes,no,3,3,4,7,7,9,75202,2,2.5,2,3,7,Medium Risk,0,0,1,0,0.25,2.1375,Unknown
+371,372,MS,M,18,Rural,Less than or equal to 3,Living together,1,2,at_home,services,other,father,30 min. to 1 hour,<2 hours,0,no,yes,yes,no,yes,4,3,3,14,12,12,74274,2,1.5,3,2,7,Medium Risk,0,0,0,1,0.2,1.88,Unknown
+372,373,MS,F,17,Urban,Greater than 3,Living together,2,2,other,at_home,home,mother,<15 min.,5 to 10 hours,0,no,no,no,yes,no,3,3,8,13,11,11,98044,1,2,3,2,6,Medium Risk,0,1,1,0,0.5,1.625,Unknown
+373,374,MS,F,17,Rural,Greater than 3,Living together,1,2,other,other,course,mother,<15 min.,<2 hours,0,no,no,no,yes,yes,3,1,14,6,5,5,43467,3,1.5,3,3,9,High Risk,0,1,0,1,0.45,2.6175,Unknown
+374,375,MS,F,18,Rural,Less than or equal to 3,Living together,4,4,other,other,reputation,mother,15 to 30 min.,5 to 10 hours,0,no,no,no,yes,yes,5,1,0,19,18,19,66836,3,4,1,1,5,Low Risk,0,0,0,0,0,1.45,Unknown
+375,376,MS,F,18,Rural,Greater than 3,Living together,1,1,other,other,home,mother,>1 hour,5 to 10 hours,0,no,no,no,yes,yes,4,4,2,8,8,10,73564,2,1,3,1,6,Medium Risk,0,1,0,1,0.45,1.5175,Unknown
+376,377,MS,F,20,Urban,Greater than 3,Living together,4,2,health,other,course,other,15 to 30 min.,5 to 10 hours,2,no,yes,yes,yes,yes,5,3,4,15,14,15,197392,1,3,2,3,6,Medium Risk,0,1,0,0,0.25,1.8375,Unknown
+377,378,MS,F,18,Rural,Less than or equal to 3,Living together,4,4,teacher,services,course,mother,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,5,2,4,8,9,10,2275178,1,4,1,2,4,Low Risk,0,0,0,0,0,1.25,Unknown
+378,379,MS,F,18,Urban,Greater than 3,Living together,3,3,other,other,home,mother,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,4,1,0,15,15,15,70482,2,3,2,1,5,Low Risk,0,1,0,0,0.25,1.3375,Unknown
+379,380,MS,F,17,Rural,Greater than 3,Living together,3,1,at_home,other,reputation,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,1,17,10,10,10,65790,3,2,3,3,9,High Risk,0,1,0,0,0.25,2.5875,Unknown
+380,381,MS,M,18,Urban,Greater than 3,Living together,4,4,teacher,teacher,home,father,<15 min.,2 to 5 hours,0,no,no,yes,yes,yes,3,2,4,15,14,14,197016,1,4,1,2,4,Low Risk,0,1,0,0,0.25,1.2875,Unknown
+381,382,MS,M,18,Rural,Greater than 3,Living together,2,1,other,other,other,mother,15 to 30 min.,<2 hours,0,no,no,no,yes,yes,4,5,5,7,6,7,63969,3,1.5,3,2,8,High Risk,0,1,0,1,0.45,2.2175,Unknown
+382,383,MS,M,17,Urban,Greater than 3,Living together,2,3,other,services,home,father,15 to 30 min.,2 to 5 hours,0,no,no,no,yes,yes,4,3,2,11,11,10,68250,3,2.5,2,1,6,Medium Risk,0,1,0,0,0.25,1.6375,Unknown
+383,384,MS,M,19,Rural,Greater than 3,Living together,1,1,other,services,other,mother,15 to 30 min.,<2 hours,1,no,no,no,yes,no,4,5,0,6,5,0,71434,2,1,3,2,7,Medium Risk,0,1,1,1,0.7,1.955,Unknown
+384,385,MS,M,18,Rural,Greater than 3,Living together,4,2,other,other,home,father,15 to 30 min.,<2 hours,1,no,no,yes,yes,no,5,3,14,6,5,5,72754,2,3,2,3,7,Medium Risk,0,1,1,0,0.5,2.175,Unknown
+385,386,MS,F,18,Rural,Greater than 3,Living together,2,2,at_home,other,other,mother,15 to 30 min.,5 to 10 hours,0,no,no,yes,yes,no,5,4,2,10,9,10,74852,2,2,3,1,6,Medium Risk,0,1,1,0,0.5,1.525,Unknown
+386,387,MS,F,18,Rural,Greater than 3,Living together,4,4,teacher,at_home,reputation,mother,30 min. to 1 hour,<2 hours,0,no,yes,yes,yes,yes,4,5,7,6,5,6,1052753,1,4,1,2,4,Low Risk,0,1,0,0,0.25,1.2875,Unknown
+387,388,MS,F,19,Rural,Greater than 3,Living together,2,3,services,other,course,mother,<15 min.,5 to 10 hours,1,no,no,no,yes,yes,5,5,0,7,5,0,5288001,1,2.5,2,2,5,Low Risk,0,1,0,0,0.25,1.4375,Unknown
+388,389,MS,F,18,Urban,Less than or equal to 3,Living together,3,1,teacher,services,course,mother,<15 min.,2 to 5 hours,0,no,yes,yes,yes,yes,4,1,0,7,9,8,4121808,1,2,3,1,5,Low Risk,0,0,0,0,0,1.15,Unknown
+389,390,MS,F,18,Urban,Greater than 3,Living together,1,1,other,other,course,mother,15 to 30 min.,2 to 5 hours,1,no,no,no,yes,no,1,5,0,6,5,0,1895857,1,1,3,2,6,Medium Risk,0,1,1,1,0.7,1.655,Unknown
+390,391,MS,M,20,Urban,Less than or equal to 3,Apart,2,2,services,services,course,other,<15 min.,2 to 5 hours,2,no,yes,yes,yes,no,5,4,11,9,9,9,68906,3,2,3,3,9,High Risk,0,0,1,0,0.25,2.5875,Unknown
+391,392,MS,M,17,Urban,Less than or equal to 3,Living together,3,1,services,services,course,mother,15 to 30 min.,<2 hours,0,no,no,no,yes,yes,2,2,3,14,16,16,73276,2,2,3,2,7,Medium Risk,0,0,0,0,0,1.85,Unknown
+392,393,MS,M,21,Rural,Greater than 3,Living together,1,1,other,other,course,other,<15 min.,<2 hours,3,no,no,no,yes,no,5,3,3,10,8,7,68744,3,1,3,3,9,High Risk,0,1,1,1,0.7,2.655,Unknown
+393,394,MS,M,18,Rural,Less than or equal to 3,Living together,3,2,services,other,course,mother,30 min. to 1 hour,<2 hours,0,no,no,no,yes,yes,4,5,0,11,12,10,70806,2,2.5,2,1,5,Low Risk,0,0,0,0,0,1.3,Unknown
+394,395,MS,M,19,Urban,Less than or equal to 3,Living together,1,1,other,at_home,course,father,<15 min.,<2 hours,0,no,no,no,yes,yes,3,5,5,8,9,9,71032,2,1,3,2,7,Medium Risk,0,0,0,1,0.2,1.88,Unknown
